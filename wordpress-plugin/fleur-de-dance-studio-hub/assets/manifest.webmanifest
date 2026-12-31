@@ -1,0 +1,31 @@
+{
+  "name": "Fleur de Dance — Studio Hub",
+  "short_name": "FDD Studio",
+  "description": "Launcher PWA for the Fleur de Dance interactive movement ecosystem — Warm-Up & Body Prep, Creative Flow & Improv, Technique & Musicality, and Partner Play & Game Night.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f1115",
+  "theme_color": "#0f1115",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
