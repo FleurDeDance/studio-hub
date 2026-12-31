@@ -1,12 +1,12 @@
 /* ==========================================================================
-   Fleur de Dance Studio Hub — Ecosystem Catalog & Intent Router Data
+   Fleur de Dance Studio Hub — Ecosystem Catalog & Intent Router Data (v2.0.0)
    Single source of truth for all Fleur de Dance studio web apps, mood routes,
-   and multi-app session recipes.
+   and multi-app guided sessions.
    Tip: Set `comingSoon: false` on any staged app below when it goes live!
    ========================================================================== */
 
 window.FDD_STUDIO_DATA = {
-  hubVersion: "1.3.0",
+  hubVersion: "2.0.0",
   brand: {
     name: "Fleur de Dance",
     hubTitle: "Studio Hub",
@@ -16,20 +16,18 @@ window.FDD_STUDIO_DATA = {
 
   /* ------------------------------------------------------------------------
      THE 4 CORE ROUTES ("How do you want to move today?")
+     Concise 1-line summaries for instant 3-second scanning.
      ------------------------------------------------------------------------ */
   routes: [
     {
       id: "body-prep",
       label: "Warm-Up & Body Prep",
       shortLabel: "Body Prep",
-      kicker: "Arrive & Stabilize",
-      summary: "Joint-friendly activation, 360° breathing, grounding warm-up arcs, and pocket ear warm-ups.",
+      summary: "Joint-safe activation, 360° breath & grounding",
       accent: "#3D8B74",
-      accentSoft: "rgba(61, 139, 116, 0.16)",
       icon: "sunrise",
       recommendedCombo: {
-        title: "Recommended 10-Min Arrival Flow",
-        description: "Turn on deep joint support with 2–3 cards in Tensegrity Quest, then flow through the 5-Minute Elemental Warm-Up Arc.",
+        label: "Suggested warm-up pair",
         appIds: ["tensegrity-quest", "the-elemental-deck"]
       },
       appOrder: [
@@ -43,14 +41,11 @@ window.FDD_STUDIO_DATA = {
       id: "creative-flow",
       label: "Creative Flow & Improv",
       shortLabel: "Creative Flow",
-      kicker: "Explore & Express",
-      summary: "Break out of autopilot with elemental qualities, Laban/Bartenieff cues, and solo musical improvisation.",
-      accent: "#9D7CF4",
-      accentSoft: "rgba(157, 124, 244, 0.16)",
+      summary: "Elements, Laban cues & fresh expression",
+      accent: "#8464D6",
       icon: "flow",
       recommendedCombo: {
-        title: "Recommended Habit-Breaker Session",
-        description: "Pick a Single-Card Focus or Habit-Breaker prompt in Movement Catalyst, then layer it over a live groove in The Phrase Architect.",
+        label: "Suggested creative pair",
         appIds: ["movement-catalyst", "the-phrase-architect"]
       },
       appOrder: [
@@ -63,14 +58,11 @@ window.FDD_STUDIO_DATA = {
       id: "technique-musicality",
       label: "Technique & Musicality",
       shortLabel: "Technique",
-      kicker: "Study & Refine",
-      summary: "Train Boom vs. Tick ear accuracy, decode 32-beat pattern math, drill WCS foundations, and build joint control.",
-      accent: "#16A394",
-      accentSoft: "rgba(22, 163, 148, 0.16)",
+      summary: "Boom/Tick ear training & 32-beat phrasing",
+      accent: "#168F82",
       icon: "compass",
       recommendedCombo: {
-        title: "Recommended Ear-to-Phrase Progression",
-        description: "Lock into Boom (1, 3, 5, 7) vs. Tick (2, 4, 6, 8) in Downbeat Decoder, then zoom out to 32-beat phrasing & Bridge to 1 in The Phrase Architect.",
+        label: "Suggested ear-to-phrase pair",
         appIds: ["downbeat-decoder", "the-phrase-architect"]
       },
       appOrder: [
@@ -85,14 +77,11 @@ window.FDD_STUDIO_DATA = {
       id: "partner-game-night",
       label: "Partner Play & Game Night",
       shortLabel: "Game Night",
-      kicker: "Connect & Play",
-      summary: "WCS dice rolls, 24 Twist Cards, Flip Detector ear quizzes, secret partner cues, and 10-foot studio TV modes.",
-      accent: "#E86075",
-      accentSoft: "rgba(232, 96, 117, 0.16)",
+      summary: "WCS dice, twist cards & studio TV games",
+      accent: "#C95267",
       icon: "spark",
       recommendedCombo: {
-        title: "Recommended Social Floor Jam",
-        description: "Test the room with Downbeat Decoder's Flip Detector, break the ice with Secret Mismatch, then throw Slot & Roll onto the studio TV!",
+        label: "Suggested game night trio",
         appIds: ["downbeat-decoder", "movement-catalyst", "slot-and-roll"]
       },
       appOrder: [
@@ -107,55 +96,56 @@ window.FDD_STUDIO_DATA = {
 
   /* ------------------------------------------------------------------------
      THE FLEUR DE DANCE STUDIO APPS
-     Set `comingSoon: true` to hold an app back until published.
+     Each app has a concise `shortSummary` (shown on card) and rich
+     `description` + `highlights` (revealed cleanly in Details).
      ------------------------------------------------------------------------ */
   apps: [
     {
       id: "downbeat-decoder",
       name: "Downbeat Decoder",
       subtitle: "Boom & Tick Pocket Lab • Multi-Stem Ear Training",
-      description: "Train your ears to separate the Boom (1, 3, 5, 7) from the Tick (2, 4, 6, 8) with a live 5-stem synthesizer, Catch the Pocket tap game, Flip Detector quizzes, and Beginner-to-Experienced trap grooves.",
+      shortSummary: "Hear Boom (1, 3, 5, 7) vs. Tick (2, 4, 6, 8) with live multi-stem grooves, tap games, and flip quizzes.",
+      description: "Train your ears to separate the Boom (downbeat: 1, 3, 5, 7) from the Tick (backbeat: 2, 4, 6, 8) using a live 5-stem synthesizer, Catch the Pocket timing game, Flip Detector quizzes, and Beginner-to-Experienced trap grooves.",
       url: "https://fleurdedance.github.io/downbeat-decoder/",
       status: "live",
-      accent: "#14b8a6",
-      badge: "Ear Training Lab",
+      accent: "#168F82",
+      badge: "Ear Training",
       glyph: "downbeat",
       routes: ["technique-musicality", "body-prep", "partner-game-night"],
-      styles: ["wcs", "ballroom", "any-dance"],
+      styles: ["West Coast Swing", "Ballroom & Partner", "Any Dance"],
       players: ["solo", "partner", "group"],
       duration: "5–20 min",
       hasAudio: true,
       hasProjector: true,
-      tags: ["downbeat", "upbeat", "boom", "tick", "pocket", "ear training", "stems", "rhythm", "flip detector", "wcs", "musicality", "projector", "ghost dropout"],
       highlights: [
         "5-stem Strip & Reveal + Hold-to-Isolate (S)",
         "Catch the Pocket adaptive timing game",
         "Flip Detector (Cold Drop-In & Locked or Flipped?)",
-        "Beginner → Experienced Trap grooves + Projector"
+        "Beginner → Experienced Trap grooves + 10-ft Projector"
       ],
       routeTips: {
-        "technique-musicality": "Start in Stem Lab with the Band Mix Slider & Hold-to-Isolate (S), then test yourself in Catch the Pocket.",
-        "body-prep": "Run Studio Floor Auto-Cycle on Slow WCS Groove to settle your weight into the Boom (1, 3, 5, 7) before dancing.",
-        "partner-game-night": "Project Flip Detector on the studio TV and challenge the room on Double-Kick Funk & Four-on-the-Floor traps!"
+        "technique-musicality": "Start in Stem Lab with Hold-to-Isolate (S), then test your timing in Catch the Pocket.",
+        "body-prep": "Run Studio Floor Auto-Cycle on Slow WCS Groove to settle your weight into the Boom before dancing.",
+        "partner-game-night": "Project Flip Detector on the studio TV and challenge the room on Experienced Trap grooves."
       }
     },
     {
       id: "the-phrase-architect",
       name: "The Phrase Architect",
       subtitle: "Musicality Lab • 32-Beat Phrasing & Pattern Math",
-      description: "Hear and feel 4×8 musical architecture, hunt surprise hits with a 10-ft teleprompter, solve Bridge to 1 pattern math, and map real songs in Track Lab.",
+      shortSummary: "Feel 4×8 musical architecture, hunt surprise hits, and map 6- and 8-count patterns cleanly onto Major 1.",
+      description: "An interactive musicality studio featuring 4×8 Phrase Pulse grids, Hit Hunter live improvisation teleprompter, Bridge to 1 pattern-to-phrase math, and Track Lab for marking hits on your own music.",
       url: "https://fleurdedance.github.io/the-phrase-architect/",
       status: "live",
-      accent: "#eab308",
+      accent: "#B88416",
       badge: "Musicality Lab",
       glyph: "phrase",
       routes: ["technique-musicality", "creative-flow", "partner-game-night"],
-      styles: ["wcs", "ballroom", "any-dance"],
+      styles: ["West Coast Swing", "Ballroom & Partner", "Country / NC2S"],
       players: ["solo", "partner", "group"],
       duration: "5–30 min",
       hasAudio: true,
       hasProjector: true,
-      tags: ["32-beat", "musicality", "wcs", "hit hunter", "bridge to 1", "bpm", "metronome", "track lab", "phrasing", "ballroom", "country", "projector"],
       highlights: [
         "4×8 Phrase Pulse & custom beat pinning",
         "Hit Hunter teleprompter + Elemental crossover",
@@ -165,26 +155,26 @@ window.FDD_STUDIO_DATA = {
       routeTips: {
         "technique-musicality": "Open Bridge to 1 to see how 6- and 8-count patterns cross barlines and land cleanly on Major 1.",
         "creative-flow": "Use Phrase Pulse or Track Lab to pin custom accents, melts, and pauses over your favorite song.",
-        "partner-game-night": "Switch to Hit Hunter, press P for 10-ft Projector Mode, and toggle the Elemental Deck Crossover!"
+        "partner-game-night": "Switch to Hit Hunter, press P for 10-ft Projector Mode, and toggle the Elemental Deck Crossover."
       }
     },
     {
       id: "slot-and-roll",
       name: "Slot & Roll",
       subtitle: "West Coast Swing Modular Dice Game",
-      description: "Roll modular West Coast Swing patterns across Foundations and Social Floor modes, draw from 24 Twist Cards, lock 24/32-beat phrases, and dance to the built-in 92 BPM mix.",
+      shortSummary: "Roll modular WCS sequences, draw from 24 Twist Cards, lock 24/32-beat phrases, and dance to the 92 BPM mix.",
+      description: "A playful West Coast Swing pattern generator with Foundations (1-Die) and Social Floor (2-Dice) modes, Three Triple Families, 24 Twist Cards, Phrase Lock extension tips, and an embedded 92 BPM mix.",
       url: "https://fleurdedance.github.io/slot-and-roll/",
       status: "live",
-      accent: "#d97706",
+      accent: "#C26D1F",
       badge: "WCS Dice Game",
       glyph: "dice",
       routes: ["partner-game-night", "technique-musicality"],
-      styles: ["wcs"],
+      styles: ["West Coast Swing"],
       players: ["partner", "group"],
       duration: "10–45 min",
       hasAudio: true,
       hasProjector: true,
-      tags: ["wcs", "west coast swing", "dice", "twist cards", "triple families", "game night", "youtube", "92 bpm", "projector", "partner"],
       highlights: [
         "Foundations (1-Die) & Social Floor (2-Dice)",
         "Three Triple Families + 24 Twist Cards",
@@ -192,7 +182,7 @@ window.FDD_STUDIO_DATA = {
         "Studio Projector View + FDD 92 BPM Mix"
       ],
       routeTips: {
-        "partner-game-night": "Switch to Social Floor Mode + Projector View, roll a sequence, and deal a Twist Card for the room!",
+        "partner-game-night": "Switch to Social Floor Mode + Projector View, roll a sequence, and deal a Twist Card for the room.",
         "technique-musicality": "Use Foundations Mode with Phrase Lock enabled to drill Three Triple Families and clean extensions."
       }
     },
@@ -200,19 +190,19 @@ window.FDD_STUDIO_DATA = {
       id: "the-elemental-deck",
       name: "The Elemental Deck",
       subtitle: "Earth • Water • Fire • Air • Aether Movement Deck",
-      description: "A studio-grade creative movement generator with Single, Fusion (Upper/Lower split), and opposing Partner modes, Evolve shifts, adaptive soundscapes, and a guided 5-Minute Warm-Up Arc.",
+      shortSummary: "Explore Earth, Water, Fire, Air & Aether qualities across Solo, Fusion, Partner modes, and a 5-Min Warm-Up Arc.",
+      description: "A creative movement generator featuring Single, Fusion (Upper/Lower split), and opposing Partner modes, Evolve mid-phrase shifts, built-in elemental soundscapes, and a guided 5-Minute Warm-Up Arc.",
       url: "https://fleurdedance.github.io/the-elemental-deck/",
       status: "live",
-      accent: "#c86d44",
+      accent: "#B85C38",
       badge: "Creative Flow",
       glyph: "elemental",
       routes: ["creative-flow", "body-prep", "partner-game-night"],
-      styles: ["any-dance", "wcs", "ballroom"],
+      styles: ["Any Dance / Somatic", "West Coast Swing", "Ballroom & Partner"],
       players: ["solo", "partner", "group"],
       duration: "5–20 min",
       hasAudio: true,
       hasProjector: true,
-      tags: ["improv", "elements", "earth", "water", "fire", "air", "aether", "warm-up", "fusion", "partner", "soundscape", "mirror mode"],
       highlights: [
         "Guided 5-Minute Elemental Warm-Up Arc",
         "Single, Fusion & Opposing Partner Modes",
@@ -220,28 +210,28 @@ window.FDD_STUDIO_DATA = {
         "Built-in Elemental Soundscapes & Mirror Mode"
       ],
       routeTips: {
-        "body-prep": "Run the guided 5-Minute Elemental Warm-Up Arc (Earth → Water → Fire → Air → Aether) to arrive in your whole body.",
+        "body-prep": "Run the 5-Minute Elemental Warm-Up Arc (Earth → Water → Fire → Air → Aether) to arrive in your body.",
         "creative-flow": "Try Fusion Mode (opposing Upper & Lower body elements) with Evolve on for smooth mid-phrase shifts.",
-        "partner-game-night": "Choose Partner Mode with the Connection Lens on—opposing elements guaranteed every round!"
+        "partner-game-night": "Choose Partner Mode with Connection Lens on — opposing elements guaranteed every round."
       }
     },
     {
       id: "movement-catalyst",
       name: "Movement Catalyst",
       subtitle: "Laban / Bartenieff & Somatic Creative Studio",
-      description: "91 curated Laban Effort, Bartenieff Fundamentals, and Anatomy of Art prompts with Single-Card Focus Mode, 1-tap studio sessions, Habit-Breaker play, and Secret Mismatch partner rounds.",
+      shortSummary: "Break choreography habits with 91 Laban/Bartenieff prompts, Single-Card Focus, and Secret Mismatch play.",
+      description: "91 curated Laban Effort, Bartenieff Fundamentals, and Anatomy of Art movement prompts with Single-Card Focus Mode, inline plain-English explanations, Habit-Breaker mode, and Secret Mismatch partner rounds.",
       url: "https://fleurdedance.github.io/movement-catalyst/",
       status: "live",
-      accent: "#9D7CF4",
+      accent: "#7E5ED1",
       badge: "Laban Studio",
       glyph: "catalyst",
       routes: ["creative-flow", "partner-game-night"],
-      styles: ["any-dance", "wcs", "ballroom"],
+      styles: ["Any Dance / Somatic", "West Coast Swing", "Ballroom & Partner"],
       players: ["solo", "partner", "group"],
       duration: "5–25 min",
       hasAudio: true,
       hasProjector: false,
-      tags: ["laban", "bartenieff", "somatic", "choreography", "habit breaker", "secret mismatch", "improv", "prompts", "effort"],
       highlights: [
         "91 Laban, Bartenieff & somatic prompts",
         "Single-Card Focus Mode + inline explanations",
@@ -249,32 +239,32 @@ window.FDD_STUDIO_DATA = {
         "Habit-Breaker mode for fresh choreography"
       ],
       routeTips: {
-        "creative-flow": "Open Single-Card Focus or Habit-Breaker Mode and live inside one Laban or somatic cue for a full track.",
-        "partner-game-night": "Play Secret Mismatch—each partner secretly draws a quality, dances 30 seconds, and guesses the other's cue."
+        "creative-flow": "Open Single-Card Focus or Habit-Breaker Mode and live inside one Laban cue for a full track.",
+        "partner-game-night": "Play Secret Mismatch — each partner dances a hidden quality for 30 seconds and guesses the other's cue."
       }
     },
     {
       id: "tensegrity-quest",
       name: "Tensegrity Quest",
       subtitle: "Hypermobility Micro-Workout & 360° Breath Deck",
-      description: "Joint-smart micro-workout cards built for hypermobile movers—featuring zero-gear desk snacks, Joint Guard safety filtering, 1-tap exercise swaps, and a slow-tempo 360° breath pacer.",
+      shortSummary: "Joint-smart micro-workouts for hypermobile movers with Joint Guard safety filters and a 360° breath pacer.",
+      description: "Hypermobility-friendly movement snacks requiring zero equipment, complete with Joint Guard filtering for sensitive joints, 1-tap swaps, and a calming slow-tempo & 360° breath audio pacer.",
       url: "https://fleurdedance.github.io/tensegrity-quest/",
       status: "live",
-      accent: "#3D8B74",
+      accent: "#3D7E68",
       badge: "Joint-Smart Prep",
       glyph: "tensegrity",
       routes: ["body-prep", "technique-musicality"],
-      styles: ["any-dance", "wcs", "ballroom"],
+      styles: ["Any Dance / Somatic", "Hypermobility-Friendly"],
       players: ["solo"],
       duration: "3–15 min",
       hasAudio: true,
       hasProjector: false,
-      tags: ["hypermobility", "joint guard", "breath", "360 breath", "conditioning", "warm-up", "micro-workout", "desk snack", "rehab", "stability"],
       highlights: [
         "Joint Guard filtering for sensitive joints",
         "Zero-gear studio & desk movement snacks",
         "Slow-tempo & 360° breath audio pacer",
-        "1-tap swaps & Cozy Hearth / Warm Studio themes"
+        "1-tap swaps & Warm Studio / Cozy Hearth themes"
       ],
       routeTips: {
         "body-prep": "Set your Joint Guard filter and pull 2–3 cards with the 360° breath pacer before stepping onto the floor.",
@@ -287,19 +277,19 @@ window.FDD_STUDIO_DATA = {
       comingSoon: true,
       name: "Movement Atlas for WCS",
       subtitle: "56-Move West Coast Swing Anatomical Reference",
-      description: "82 custom Coral/Violet anatomical plates across 7 chapters, with Follow Focus, Lead Focus, and Solo Practice perspectives, count-by-count check-offs, switch tracking, and a built-in WCS BPM metronome.",
+      shortSummary: "Explore 56 WCS moves across 82 Follow, Lead & Solo anatomical plates with a built-in BPM metronome.",
+      description: "82 custom anatomical plates across 7 chapters, with Follow Focus, Lead Focus, and Solo Practice perspectives, count-by-count check-offs, Lead/Follow & L/R symmetry tracking, and a built-in WCS BPM metronome.",
       url: "https://fleurdedance.github.io/movement-atlas-for-wcs/",
       status: "live",
-      accent: "#16A394",
+      accent: "#168F82",
       badge: "WCS Anatomy Atlas",
       glyph: "atlas-wcs",
       routes: ["technique-musicality", "body-prep"],
-      styles: ["wcs"],
+      styles: ["West Coast Swing"],
       players: ["solo", "partner"],
       duration: "5–30 min",
       hasAudio: true,
       hasProjector: false,
-      tags: ["atlas", "anatomy", "wcs", "west coast swing", "lead", "follow", "muscles", "metronome", "triple families", "whips", "turns", "symmetry"],
       highlights: [
         "56 moves · 82 Follow / Lead / Solo plates",
         "Train by Target Muscle & count check-offs",
@@ -307,14 +297,14 @@ window.FDD_STUDIO_DATA = {
         "Built-in 80 / 98 / 116 BPM WCS metronome"
       ],
       routeTips: {
-        "technique-musicality": "Switch between Follow Focus, Lead Focus, and Solo Practice to inspect target muscles, frame cues, and safety checks.",
-        "body-prep": "Filter to Posture & Grounding or Solo Practice moves and warm up with the built-in 80 BPM WCS metronome."
+        "technique-musicality": "Switch between Follow Focus, Lead Focus, and Solo Practice to inspect target muscles and frame cues.",
+        "body-prep": "Filter to Posture & Grounding or Solo Practice moves and warm up with the 80 BPM metronome."
       }
     }
   ],
 
   /* ------------------------------------------------------------------------
-     MULTI-APP STUDIO SESSION RECIPES (100% live apps)
+     GUIDED SESSIONS (Multi-app workflows in the second clean tab)
      ------------------------------------------------------------------------ */
   recipes: [
     {
@@ -323,23 +313,22 @@ window.FDD_STUDIO_DATA = {
       duration: "15 min",
       mood: "Warm-Up & Body Prep",
       routeId: "body-prep",
-      style: "Any Dance",
-      description: "Transition smoothly from desk or car to the dance floor—stabilize joints first, then unlock full-body flow.",
+      description: "Stabilize your joints first, then open into grounded full-body flow.",
       steps: [
         {
           appId: "tensegrity-quest",
           duration: "5 min",
-          prompt: "Set Joint Guard and complete 2–3 slow-tempo stability cards with 360° breathing."
+          prompt: "Set Joint Guard and complete 2–3 slow-tempo cards with 360° breathing."
         },
         {
           appId: "the-elemental-deck",
           duration: "5 min",
-          prompt: "Run the built-in 5-Minute Elemental Warm-Up Arc (Earth → Water → Fire → Air → Aether)."
+          prompt: "Run the guided 5-Minute Elemental Warm-Up Arc."
         },
         {
           appId: "movement-catalyst",
           duration: "5 min",
-          prompt: "Draw 1 Single-Card Focus prompt and dance one full favorite track exploring it."
+          prompt: "Draw 1 Single-Card Focus prompt and dance one full track."
         }
       ]
     },
@@ -349,49 +338,47 @@ window.FDD_STUDIO_DATA = {
       duration: "20 min",
       mood: "Technique & Musicality",
       routeId: "technique-musicality",
-      style: "West Coast Swing",
-      description: "Build musicality from the beat up: lock into Boom vs. Tick first, map 32-beat phrasing, then roll live combinations.",
+      description: "Build musicality from the beat up: Boom vs. Tick, 32-beat phrasing, then live rolls.",
       steps: [
         {
           appId: "downbeat-decoder",
           duration: "5 min",
-          prompt: "Run Stem Lab Auto-Cycle or Catch the Pocket to feel Boom (1, 3, 5, 7) vs. Tick (2, 4, 6, 8) effortlessly."
+          prompt: "Lock your weight into Boom (1, 3, 5, 7) vs. Tick (2, 4, 6, 8) in Stem Lab or Catch the Pocket."
         },
         {
           appId: "the-phrase-architect",
           duration: "8 min",
-          prompt: "Solve 2 phrases in Bridge to 1, then run Hit Hunter on Guided or Studio difficulty."
+          prompt: "Solve 2 phrases in Bridge to 1, then run Hit Hunter on Guided or Studio."
         },
         {
           appId: "slot-and-roll",
           duration: "7 min",
-          prompt: "Roll a Foundations 32-beat Phrase Lock sequence and dance it right inside the pocket you just trained."
+          prompt: "Roll a Foundations 32-beat Phrase Lock sequence right inside the pocket."
         }
       ]
     },
     {
       id: "wcs-game-night",
       title: "WCS Social Floor Game Night",
-      duration: "30+ min",
+      duration: "30 min",
       mood: "Partner Play & Game Night",
       routeId: "partner-game-night",
-      style: "West Coast Swing",
-      description: "Built for studio TVs, group classes, and practice parties—escalating from ear-training quizzes to wild twists.",
+      description: "Built for studio TVs and group parties — from ear quizzes to surprise twists.",
       steps: [
         {
           appId: "downbeat-decoder",
           duration: "6 min",
-          prompt: "Put Flip Detector on the projector and test the room with Cold Drop-In & Experienced Traps!"
+          prompt: "Project Flip Detector and challenge the room on Cold Drop-In & Traps."
         },
         {
           appId: "movement-catalyst",
           duration: "8 min",
-          prompt: "Play 2 rounds of Secret Mismatch—guess your partner's hidden Laban quality."
+          prompt: "Play 2 rounds of Secret Mismatch — guess your partner's hidden Laban quality."
         },
         {
           appId: "slot-and-roll",
           duration: "16 min",
-          prompt: "Switch to Social Floor Mode, press play on the 92 BPM Mix, and draw Twist Cards."
+          prompt: "Switch to Social Floor Mode, play the 92 BPM Mix, and draw Twist Cards."
         }
       ]
     },
@@ -401,18 +388,17 @@ window.FDD_STUDIO_DATA = {
       duration: "20 min",
       mood: "Creative Flow & Improv",
       routeId: "creative-flow",
-      style: "Any Dance",
-      description: "Bust out of autopilot patterns and map fresh accents onto a song you're choreographing or competing to.",
+      description: "Step out of autopilot patterns and pin fresh accents onto your music.",
       steps: [
         {
           appId: "movement-catalyst",
           duration: "10 min",
-          prompt: "Turn on Habit-Breaker Mode and gather 2 unexpected Laban/Bartenieff constraints."
+          prompt: "Turn on Habit-Breaker Mode and gather 2 unexpected Laban constraints."
         },
         {
           appId: "the-phrase-architect",
           duration: "10 min",
-          prompt: "Load your song in Track Lab (or Room Music Sync) and press M to mark real hits for those ideas."
+          prompt: "Load your song in Track Lab (or Room Music Sync) and press M to mark real hits."
         }
       ]
     }
