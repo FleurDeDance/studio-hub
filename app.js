@@ -195,12 +195,21 @@
   }
 
   function postHubHeight() {
-    if (!dom.hubShell || window.parent === window) return;
+    if (!dom.hubShell || window.parent === window || state.activeStageAppId) return;
     try {
       const h = Math.ceil(dom.hubShell.getBoundingClientRect().height);
       if (h > 0) {
         window.parent.postMessage({ type: "studioHubHeight", height: h }, "*");
       }
+    } catch {
+      // Ignore cross-origin parent posting errors
+    }
+  }
+
+  function postStageState(isOpen) {
+    if (window.parent === window) return;
+    try {
+      window.parent.postMessage({ type: "studioHubStageState", open: Boolean(isOpen) }, "*");
     } catch {
       // Ignore cross-origin parent posting errors
     }
@@ -868,6 +877,7 @@
     // Open stage overlay
     if (dom.studioStage) dom.studioStage.hidden = false;
     document.body.classList.add("stage-open");
+    postStageState(true);
 
     if (dom.stageLoading) {
       dom.stageLoading.classList.remove("hidden");
@@ -916,6 +926,7 @@
     state.activeRecipeContext = null;
     if (dom.studioStage) dom.studioStage.hidden = true;
     document.body.classList.remove("stage-open");
+    postStageState(false);
     if (!silent) {
       requestAnimationFrame(postHubHeight);
     }
