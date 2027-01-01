@@ -247,8 +247,8 @@ window.FDD_STUDIO_DATA = {
       id: "tensegrity-quest",
       name: "Tensegrity Quest",
       subtitle: "Hypermobility Micro-Workout & 360° Breath Deck",
-      shortSummary: "Joint-smart micro-workouts for hypermobile movers with Joint Guard safety filters and a 360° breath pacer.",
-      description: "Hypermobility-friendly movement snacks requiring zero equipment, complete with Joint Guard filtering for sensitive joints, 1-tap swaps, and a calming slow-tempo & 360° breath audio pacer.",
+      shortSummary: "Zero-gear joint-smart micro-workouts with 1-tap Joint Guard protection, plain-English Basics & a 360° breath pacer.",
+      description: "Hypermobility-friendly movement snacks that default to zero equipment (with Home Gym & Travel modes 1 tap away), featuring 1-tap Joint Guard filtering for tender joints, plain-English Basics, 1-tap swaps, and a calming slow-tempo & 360° breath audio pacer.",
       url: "https://fleurdedance.github.io/tensegrity-quest/",
       status: "live",
       accent: "#3D7E68",
@@ -261,10 +261,10 @@ window.FDD_STUDIO_DATA = {
       hasAudio: true,
       hasProjector: false,
       highlights: [
-        "Joint Guard filtering for sensitive joints",
-        "Zero-gear studio & desk movement snacks",
-        "Slow-tempo & 360° breath audio pacer",
-        "1-tap swaps & Warm Studio / Cozy Hearth themes"
+        "1-tap Joint Guard filtering for tender or unstable joints",
+        "Zero-gear Studio/Living Room default (+ Home Gym & Travel)",
+        "Plain-English Basics + slow-tempo & 360° breath pacer",
+        "Smart Stops (full credit for stopping early) & Warm/Dark themes"
       ],
       routeTips: {
         "body-prep": "Set your Joint Guard filter and pull 2–3 cards with the 360° breath pacer before stepping onto the floor.",
