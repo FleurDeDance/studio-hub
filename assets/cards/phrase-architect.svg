@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" preserveAspectRatio="xMaxYMid slice">
+  <defs>
+    <linearGradient id="paBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14131c"/>
+      <stop offset="55%" stop-color="#1b1926"/>
+      <stop offset="100%" stop-color="#121622"/>
+    </linearGradient>
+    <linearGradient id="paGold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#c97b14"/>
+    </linearGradient>
+    <linearGradient id="paTeal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="paCoral" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#be123c"/>
+    </linearGradient>
+    <radialGradient id="paAura" cx="76%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#eab308" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#14b8a6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#paBg)"/>
+  <rect width="640" height="360" fill="url(#paAura)"/>
+
+  <!-- Subtle 4x8 Musical Architecture Grid -->
+  <g stroke="#ffffff" stroke-opacity="0.06" stroke-width="1">
+    <line x1="300" y1="72" x2="612" y2="72"/>
+    <line x1="300" y1="132" x2="612" y2="132"/>
+    <line x1="300" y1="192" x2="612" y2="192"/>
+    <line x1="300" y1="252" x2="612" y2="252"/>
+    <line x1="364" y1="42" x2="364" y2="296"/>
+    <line x1="432" y1="42" x2="432" y2="296"/>
+    <line x1="500" y1="42" x2="500" y2="296"/>
+    <line x1="568" y1="42" x2="568" y2="296"/>
+  </g>
+
+  <!-- 4 Signature Phrase Bars (directly inspired by Phrase Architect icon.svg) -->
+  <g opacity="0.88">
+    <!-- Bar 1: Establish (Gold) -->
+    <rect x="344" y="106" width="44" height="174" rx="14" fill="url(#paGold)"/>
+    <!-- Major 1 Diamond Star above Bar 1 -->
+    <polygon points="366,54 378,72 366,90 354,72" fill="#fde047"/>
+
+    <!-- Bar 2: Develop (Teal) -->
+    <rect x="408" y="156" width="44" height="124" rx="14" fill="url(#paTeal)" opacity="0.86"/>
+
+    <!-- Bar 3: Contrast (Teal) -->
+    <rect x="472" y="128" width="44" height="152" rx="14" fill="url(#paTeal)" opacity="0.72"/>
+
+    <!-- Bar 4: Build & Peak (Coral) -->
+    <rect x="536" y="82" width="44" height="198" rx="14" fill="url(#paCoral)"/>
+  </g>
+
+  <!-- Phrase Timeline Playhead Bar -->
+  <rect x="344" y="302" width="236" height="10" rx="5" fill="#ffffff" fill-opacity="0.14"/>
+  <rect x="344" y="302" width="152" height="10" rx="5" fill="url(#paGold)"/>
+  <circle cx="496" cy="307" r="6" fill="#fef08a"/>
+</svg>
