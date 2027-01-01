@@ -463,44 +463,59 @@
             : null;
 
         const metaLine = `${formatAudience(app.players)} · ${app.duration}`;
+        const artStyles = [];
+        if (app.cardArt) {
+          artStyles.push(`background-image: url('${app.cardArt}?v=${DATA.hubVersion}')`);
+        }
+        if (app.cardArtPos) artStyles.push(`background-position: ${app.cardArtPos}`);
+        if (app.cardArtSize) artStyles.push(`background-size: ${app.cardArtSize}`);
+        if (app.cardArtRepeat) artStyles.push(`background-repeat: ${app.cardArtRepeat}`);
 
         return `
-          <article class="app-card" style="--app-accent: ${app.accent};">
-            <div class="app-card-head">
-              <div class="app-card-identity">
-                <div class="app-glyph" aria-hidden="true">${glyphSvg}</div>
-                <h3 class="app-name">${escapeHtml(app.name)}</h3>
-              </div>
-              <button
-                type="button"
-                class="app-star-btn ${isStarred ? "starred" : ""}"
-                data-star-app="${app.id}"
-                aria-pressed="${isStarred ? "true" : "false"}"
-                aria-label="${isStarred ? "Remove from favorites" : "Pin as favorite"}"
-                title="${isStarred ? "Unpin favorite" : "Pin favorite"}"
-              >
-                ${isStarred ? "★" : "☆"}
-              </button>
-            </div>
-
+          <article class="app-card ${app.cardArt ? "has-art" : ""}" style="--app-accent: ${app.accent}; --card-tone: ${app.cardTone || "#171a22"};">
             ${
-              routeTip
-                ? `<p class="app-summary app-summary-cue"><strong>Start here:</strong> ${escapeHtml(routeTip)}</p>`
-                : app.goal
-                  ? `<p class="app-summary app-summary-goal"><strong>Goal:</strong> ${escapeHtml(app.goal)}</p>`
-                  : `<p class="app-summary">${escapeHtml(app.shortSummary)}</p>`
+              app.cardArt
+                ? `<div class="app-card-art" style="${artStyles.join("; ")};" aria-hidden="true"></div>
+                   <div class="app-card-scrim" aria-hidden="true"></div>`
+                : ""
             }
+            <div class="app-card-content">
+              <div class="app-card-head">
+                <div class="app-card-identity">
+                  <div class="app-glyph" aria-hidden="true">${glyphSvg}</div>
+                  <h3 class="app-name">${escapeHtml(app.name)}</h3>
+                </div>
+                <button
+                  type="button"
+                  class="app-star-btn ${isStarred ? "starred" : ""}"
+                  data-star-app="${app.id}"
+                  aria-pressed="${isStarred ? "true" : "false"}"
+                  aria-label="${isStarred ? "Remove from favorites" : "Pin as favorite"}"
+                  title="${isStarred ? "Unpin favorite" : "Pin favorite"}"
+                >
+                  ${isStarred ? "★" : "☆"}
+                </button>
+              </div>
 
-            <p class="app-meta-line">${escapeHtml(metaLine)}</p>
+              ${
+                routeTip
+                  ? `<p class="app-summary app-summary-cue"><strong>Start here:</strong> ${escapeHtml(routeTip)}</p>`
+                  : app.goal
+                    ? `<p class="app-summary app-summary-goal"><strong>Goal:</strong> ${escapeHtml(app.goal)}</p>`
+                    : `<p class="app-summary">${escapeHtml(app.shortSummary)}</p>`
+              }
 
-            <div class="app-card-actions">
-              <button type="button" class="btn-launch-primary" data-launch-app="${app.id}">
-                <span>${state.prefs.openInStage ? "Launch" : "Open"}</span>
-                <span aria-hidden="true">${state.prefs.openInStage ? "→" : "↗"}</span>
-              </button>
-              <button type="button" class="btn-details-link" data-details-app="${app.id}">
-                Details
-              </button>
+              <p class="app-meta-line">${escapeHtml(metaLine)}</p>
+
+              <div class="app-card-actions">
+                <button type="button" class="btn-launch-primary" data-launch-app="${app.id}">
+                  <span>${state.prefs.openInStage ? "Launch" : "Open"}</span>
+                  <span aria-hidden="true">${state.prefs.openInStage ? "→" : "↗"}</span>
+                </button>
+                <button type="button" class="btn-details-link" data-details-app="${app.id}">
+                  Details
+                </button>
+              </div>
             </div>
           </article>
         `;
