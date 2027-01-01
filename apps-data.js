@@ -190,8 +190,8 @@ window.FDD_STUDIO_DATA = {
       id: "the-elemental-deck",
       name: "The Elemental Deck",
       subtitle: "Earth • Water • Fire • Air • Aether Movement Deck",
-      shortSummary: "Explore Earth, Water, Fire, Air & Aether qualities across Solo, Fusion, Partner modes, and a 5-Min Warm-Up Arc.",
-      description: "A creative movement generator featuring Single, Fusion (Upper/Lower split), and opposing Partner modes, Evolve mid-phrase shifts, built-in elemental soundscapes, and a guided 5-Minute Warm-Up Arc.",
+      shortSummary: "Embody Earth, Water, Fire, Air & Aether qualities with Body Center cues, Fusion/Partner modes & a 5-Min Warm-Up Arc.",
+      description: "A creative movement studio with collapsible mode objectives, physical cues for every Element, Body Center, and Dynamic, opposing Fusion (Upper/Lower) and Partner modes, organic elemental ambience, and a guided 5-Minute Warm-Up Arc.",
       url: "https://fleurdedance.github.io/the-elemental-deck/",
       status: "live",
       accent: "#B85C38",
@@ -204,10 +204,10 @@ window.FDD_STUDIO_DATA = {
       hasAudio: true,
       hasProjector: true,
       highlights: [
+        "Collapsible Mode Objective Guide + visual Examples",
         "Guided 5-Minute Elemental Warm-Up Arc",
-        "Single, Fusion & Opposing Partner Modes",
-        "Evolve (Shift 1) & No Floor/Knees filter",
-        "Built-in Elemental Soundscapes & Mirror Mode"
+        "Single, Fusion & Opposing Partner Modes + Body Center cues",
+        "Organic Elemental Ambience, No Floor/Knees filter & Mirror Mode"
       ],
       routeTips: {
         "body-prep": "Run the 5-Minute Elemental Warm-Up Arc (Earth → Water → Fire → Air → Aether) to arrive in your body.",
