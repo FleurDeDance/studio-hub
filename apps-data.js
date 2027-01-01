@@ -162,8 +162,8 @@ window.FDD_STUDIO_DATA = {
       id: "slot-and-roll",
       name: "Slot & Roll",
       subtitle: "West Coast Swing Modular Dice Game",
-      shortSummary: "Roll modular WCS sequences, draw from 24 Twist Cards, lock 24/32-beat phrases, and dance to the 92 BPM mix.",
-      description: "A playful West Coast Swing pattern generator with Foundations (1-Die) and Social Floor (2-Dice) modes, Three Triple Families, 24 Twist Cards, Phrase Lock extension tips, and an embedded 92 BPM mix.",
+      shortSummary: "Roll 4 connected WCS moves in Simple or Studio view, draw 24 Twist Cards, lock 24/32 phrases & dance to 92 BPM.",
+      description: "A playful West Coast Swing pattern generator with a guided 1-move-at-a-time Simple View and full Studio View—complete with collapsible mode objectives, Foundations (1-Die) and Social Floor (2-Dice) tables, Three Triple Families, 24 Twist Cards, Phrase Lock extensions, and an embedded 92 BPM mix.",
       url: "https://fleurdedance.github.io/slot-and-roll/",
       status: "live",
       accent: "#C26D1F",
@@ -176,10 +176,10 @@ window.FDD_STUDIO_DATA = {
       hasAudio: true,
       hasProjector: true,
       highlights: [
-        "Foundations (1-Die) & Social Floor (2-Dice)",
-        "Three Triple Families + 24 Twist Cards",
-        "24/32 Phrase Lock & Extension Tips",
-        "Studio Projector View + FDD 92 BPM Mix"
+        "Guided Simple View (1 move at a time) & full Studio View",
+        "Foundations (1-Die) & Social Floor (2-Dice) + Mode Guide",
+        "Three Triple Families + 24 Twist Cards + 24/32 Phrase Lock",
+        "Studio Projector View + embedded FDD 92 BPM Mix"
       ],
       routeTips: {
         "partner-game-night": "Switch to Social Floor Mode + Projector View, roll a sequence, and deal a Twist Card for the room.",
