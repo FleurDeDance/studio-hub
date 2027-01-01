@@ -218,9 +218,9 @@ window.FDD_STUDIO_DATA = {
     {
       id: "movement-catalyst",
       name: "Movement Catalyst",
-      subtitle: "Laban / Bartenieff & Somatic Creative Studio",
-      shortSummary: "Break choreography habits with 91 Laban/Bartenieff prompts, Single-Card Focus, and Secret Mismatch play.",
-      description: "91 curated Laban Effort, Bartenieff Fundamentals, and Anatomy of Art movement prompts with Single-Card Focus Mode, inline plain-English explanations, Habit-Breaker mode, and Secret Mismatch partner rounds.",
+      subtitle: "Laban & Somatic Improv Studio • 91 Prompts",
+      shortSummary: "Break autopilot habits with 91 guided Laban & somatic prompts—start with 1 calm card, or layer all 5 reels.",
+      description: "Step out of trained muscle memory with 91 curated Laban Effort, Bartenieff, and somatic prompts. Opens in calm 1-Card Guided Focus with plain-English Laban basics, collapsible mode objectives, Habit-Breaker steering, 3-Part Phrase stories, and Secret Mismatch partner rounds.",
       url: "https://fleurdedance.github.io/movement-catalyst/",
       status: "live",
       accent: "#7E5ED1",
@@ -233,13 +233,13 @@ window.FDD_STUDIO_DATA = {
       hasAudio: true,
       hasProjector: false,
       highlights: [
-        "91 Laban, Bartenieff & somatic prompts",
-        "Single-Card Focus Mode + inline explanations",
-        "Secret Mismatch hidden-cue partner game",
-        "Habit-Breaker mode for fresh choreography"
+        "Starts in calm 1-Card Focus (expand to All 5 Reels anytime)",
+        "Mode Objective Guides + plain-English Laban Basics",
+        "91 Laban, Bartenieff & somatic prompts + Habit-Breaker",
+        "Secret Mismatch hidden-cue partner game & 3-Part Phrases"
       ],
       routeTips: {
-        "creative-flow": "Open Single-Card Focus or Habit-Breaker Mode and live inside one Laban cue for a full track.",
+        "creative-flow": "Start with 1 Card (Guided) and live inside a single Laban quality for one full song, then press Contrast Flip.",
         "partner-game-night": "Play Secret Mismatch — each partner dances a hidden quality for 30 seconds and guesses the other's cue."
       }
     },
