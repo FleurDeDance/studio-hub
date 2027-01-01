@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" preserveAspectRatio="xMaxYMid slice">
+  <defs>
+    <linearGradient id="ddBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f171c"/>
+      <stop offset="55%" stop-color="#112229"/>
+      <stop offset="100%" stop-color="#0d1d22"/>
+    </linearGradient>
+    <radialGradient id="boomGlow" cx="62%" cy="62%" r="36%">
+      <stop offset="0%" stop-color="#eab308" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#eab308" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#eab308" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tickGlow" cx="84%" cy="32%" r="28%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.42"/>
+      <stop offset="60%" stop-color="#14b8a6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#ddBg)"/>
+  <rect width="640" height="360" fill="url(#boomGlow)"/>
+  <rect width="640" height="360" fill="url(#tickGlow)"/>
+
+  <!-- Subtle 5-stem groove horizon lines -->
+  <g stroke="#2dd4bf" stroke-opacity="0.16" stroke-width="1.5" fill="none">
+    <path d="M220 268 Q330 242 430 268 T640 260"/>
+    <path d="M240 288 Q350 268 460 288 T640 282" stroke="#eab308" stroke-opacity="0.22"/>
+    <path d="M260 308 Q370 294 480 308 T640 304" stroke="#ffffff" stroke-opacity="0.10"/>
+  </g>
+
+  <!-- BOOM: Concentric Gravity Pulse Orb (inspired by Downbeat Decoder icon) -->
+  <g transform="translate(418, 220)">
+    <circle r="108" fill="none" stroke="#eab308" stroke-opacity="0.16" stroke-width="1.5"/>
+    <circle r="76" fill="none" stroke="#eab308" stroke-opacity="0.28" stroke-width="2"/>
+    <circle r="48" fill="#eab308" fill-opacity="0.24" stroke="#facc15" stroke-opacity="0.58" stroke-width="2.5"/>
+    <circle r="24" fill="#eab308" fill-opacity="0.88"/>
+    <line x1="-54" y1="68" x2="54" y2="68" stroke="#eab308" stroke-opacity="0.55" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- TICK: Crisp 4-point Teal Backbeat Spark -->
+  <g transform="translate(534, 118)">
+    <circle r="54" fill="none" stroke="#2dd4bf" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="6 7"/>
+    <path d="M0 -42 L10.5 -10.5 L42 0 L10.5 10.5 L0 42 L-10.5 10.5 L-42 0 L-10.5 -10.5 Z" fill="#2dd4bf" fill-opacity="0.86"/>
+    <path d="M0 -20 L5 -5 L20 0 L5 5 L0 20 L-5 5 L-20 0 L-5 -5 Z" fill="#e6fffb" fill-opacity="0.85"/>
+  </g>
+
+  <!-- Subtle Beat Dots -->
+  <g opacity="0.45">
+    <circle cx="348" cy="84" r="4" fill="#eab308"/>
+    <circle cx="384" cy="84" r="3" fill="#2dd4bf"/>
+    <circle cx="420" cy="84" r="4" fill="#eab308"/>
+    <circle cx="456" cy="84" r="3" fill="#2dd4bf"/>
+  </g>
+</svg>
