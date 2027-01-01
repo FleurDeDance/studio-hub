@@ -6,7 +6,7 @@
    ========================================================================== */
 
 window.FDD_STUDIO_DATA = {
-  hubVersion: "2.0.0",
+  hubVersion: "2.1.0",
   brand: {
     name: "Fleur de Dance",
     hubTitle: "Studio Hub",
@@ -104,6 +104,7 @@ window.FDD_STUDIO_DATA = {
       id: "downbeat-decoder",
       name: "Downbeat Decoder",
       subtitle: "Boom & Tick Pocket Lab • Multi-Stem Ear Training",
+      goal: "Hear Boom (1, 3, 5, 7) vs. Tick (2, 4, 6, 8) automatically—even in busy songs—and never step flipped.",
       shortSummary: "Hear Boom (1, 3, 5, 7) vs. Tick (2, 4, 6, 8) with live multi-stem grooves, tap games, and flip quizzes.",
       description: "Train your ears to separate the Boom (downbeat: 1, 3, 5, 7) from the Tick (backbeat: 2, 4, 6, 8) using a live 5-stem synthesizer, Catch the Pocket timing game, Flip Detector quizzes, and Beginner-to-Experienced trap grooves.",
       url: "https://fleurdedance.github.io/downbeat-decoder/",
@@ -133,6 +134,7 @@ window.FDD_STUDIO_DATA = {
       id: "the-phrase-architect",
       name: "The Phrase Architect",
       subtitle: "Musicality Lab • 32-Beat Phrasing & Pattern Math",
+      goal: "Feel 32-beat (4×8) musical stories, catch surprise hits, and land cleanly on the golden Major 1.",
       shortSummary: "Feel 4×8 musical architecture, hunt surprise hits, and map 6- and 8-count patterns cleanly onto Major 1.",
       description: "An interactive musicality studio featuring 4×8 Phrase Pulse grids, Hit Hunter live improvisation teleprompter, Bridge to 1 pattern-to-phrase math, and Track Lab for marking hits on your own music.",
       url: "https://fleurdedance.github.io/the-phrase-architect/",
@@ -162,6 +164,7 @@ window.FDD_STUDIO_DATA = {
       id: "slot-and-roll",
       name: "Slot & Roll",
       subtitle: "West Coast Swing Modular Dice Game",
+      goal: "Turn WCS basics into seamless, musical 4-move loops you can dance to real 92 BPM music.",
       shortSummary: "Roll 4 connected WCS moves in Simple or Studio view, draw 24 Twist Cards, lock 24/32 phrases & dance to 92 BPM.",
       description: "A playful West Coast Swing pattern generator with a guided 1-move-at-a-time Simple View and full Studio View—complete with collapsible mode objectives, Foundations (1-Die) and Social Floor (2-Dice) tables, Three Triple Families, 24 Twist Cards, Phrase Lock extensions, and an embedded 92 BPM mix.",
       url: "https://fleurdedance.github.io/slot-and-roll/",
@@ -190,6 +193,7 @@ window.FDD_STUDIO_DATA = {
       id: "the-elemental-deck",
       name: "The Elemental Deck",
       subtitle: "Earth • Water • Fire • Air • Aether Movement Deck",
+      goal: "Unlock fresh movement texture, contrast, and full-body flow using Earth, Water, Fire, Air & Aether cues.",
       shortSummary: "Embody Earth, Water, Fire, Air & Aether qualities with Body Center cues, Fusion/Partner modes & a 5-Min Warm-Up Arc.",
       description: "A creative movement studio with collapsible mode objectives, physical cues for every Element, Body Center, and Dynamic, opposing Fusion (Upper/Lower) and Partner modes, organic elemental ambience, and a guided 5-Minute Warm-Up Arc.",
       url: "https://fleurdedance.github.io/the-elemental-deck/",
@@ -219,6 +223,7 @@ window.FDD_STUDIO_DATA = {
       id: "movement-catalyst",
       name: "Movement Catalyst",
       subtitle: "Laban & Somatic Improv Studio • 91 Prompts",
+      goal: "Step out of autopilot choreography using one calm Laban/somatic lens at a time (or layer all 5).",
       shortSummary: "Break autopilot habits with 91 guided Laban & somatic prompts—start with 1 calm card, or layer all 5 reels.",
       description: "Step out of trained muscle memory with 91 curated Laban Effort, Bartenieff, and somatic prompts. Opens in calm 1-Card Guided Focus with plain-English Laban basics, collapsible mode objectives, Habit-Breaker steering, 3-Part Phrase stories, and Secret Mismatch partner rounds.",
       url: "https://fleurdedance.github.io/movement-catalyst/",
@@ -247,6 +252,7 @@ window.FDD_STUDIO_DATA = {
       id: "tensegrity-quest",
       name: "Tensegrity Quest",
       subtitle: "Hypermobility Micro-Workout & 360° Breath Deck",
+      goal: "Build hypermobility-safe joint stability in 3–15 min with zero gear, 1-tap Joint Guard & 360° breath.",
       shortSummary: "Zero-gear joint-smart micro-workouts with 1-tap Joint Guard protection, plain-English Basics & a 360° breath pacer.",
       description: "Hypermobility-friendly movement snacks that default to zero equipment (with Home Gym & Travel modes 1 tap away), featuring 1-tap Joint Guard filtering for tender joints, plain-English Basics, 1-tap swaps, and a calming slow-tempo & 360° breath audio pacer.",
       url: "https://fleurdedance.github.io/tensegrity-quest/",
