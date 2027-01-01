@@ -486,7 +486,9 @@
             ${
               routeTip
                 ? `<p class="app-summary app-summary-cue"><strong>Start here:</strong> ${escapeHtml(routeTip)}</p>`
-                : `<p class="app-summary">${escapeHtml(app.shortSummary)}</p>`
+                : app.goal
+                  ? `<p class="app-summary app-summary-goal"><strong>Goal:</strong> ${escapeHtml(app.goal)}</p>`
+                  : `<p class="app-summary">${escapeHtml(app.shortSummary)}</p>`
             }
 
             <p class="app-meta-line">${escapeHtml(metaLine)}</p>
@@ -651,6 +653,7 @@
     if (dom.detailsBody) {
       dom.detailsBody.innerHTML = `
         <p class="details-subtitle">${escapeHtml(app.subtitle)}</p>
+        ${app.goal ? `<div class="details-goal-box"><strong>🎯 Your Objective:</strong> ${escapeHtml(app.goal)}</div>` : ""}
         <p class="details-desc">${escapeHtml(app.description)}</p>
         <h4 class="details-subhead">What's Inside</h4>
         <ul class="details-highlights">
