@@ -6,7 +6,7 @@
    ========================================================================== */
 
 window.FDD_STUDIO_DATA = {
-  hubVersion: "2.1.0",
+  hubVersion: "2.4.0",
   brand: {
     name: "Fleur de Dance",
     hubTitle: "Studio Hub",
@@ -110,6 +110,8 @@ window.FDD_STUDIO_DATA = {
       url: "https://fleurdedance.github.io/downbeat-decoder/",
       status: "live",
       accent: "#168F82",
+      cardTone: "#0f1c22",
+      cardArt: "assets/cards/downbeat-decoder.svg",
       badge: "Ear Training",
       glyph: "downbeat",
       routes: ["technique-musicality", "body-prep", "partner-game-night"],
@@ -140,6 +142,8 @@ window.FDD_STUDIO_DATA = {
       url: "https://fleurdedance.github.io/the-phrase-architect/",
       status: "live",
       accent: "#B88416",
+      cardTone: "#161520",
+      cardArt: "assets/cards/phrase-architect.svg",
       badge: "Musicality Lab",
       glyph: "phrase",
       routes: ["technique-musicality", "creative-flow", "partner-game-night"],
@@ -170,6 +174,8 @@ window.FDD_STUDIO_DATA = {
       url: "https://fleurdedance.github.io/slot-and-roll/",
       status: "live",
       accent: "#C26D1F",
+      cardTone: "#26191c",
+      cardArt: "assets/cards/slot-and-roll.svg",
       badge: "WCS Dice Game",
       glyph: "dice",
       routes: ["partner-game-night", "technique-musicality"],
@@ -192,13 +198,16 @@ window.FDD_STUDIO_DATA = {
     {
       id: "the-elemental-deck",
       name: "The Elemental Deck",
-      subtitle: "Earth • Water • Fire • Air • Aether Movement Deck",
+      subtitle: "Earth • Water • Fire • Air • Aether Movement Studio",
       goal: "Unlock fresh movement texture, contrast, and full-body flow using Earth, Water, Fire, Air & Aether cues.",
-      shortSummary: "Embody Earth, Water, Fire, Air & Aether qualities with Body Center cues, Fusion/Partner modes & a 5-Min Warm-Up Arc.",
-      description: "A creative movement studio with collapsible mode objectives, physical cues for every Element, Body Center, and Dynamic, opposing Fusion (Upper/Lower) and Partner modes, organic elemental ambience, and a guided 5-Minute Warm-Up Arc.",
+      shortSummary: "Cinematic full-bleed Earth, Water, Fire, Air & Aether studio with Unified Trio cues, organic soundscapes & a 5-Min Warm-Up Arc.",
+      description: "A full-bleed Mythic Editorial movement studio pairing painterly elemental artwork with a focused Unified Trio stage (Element hero, somatic Body Center, and live Dynamic motion curves), tactile elemental chimes & ambient soundscapes, contextual Feel It examples, opposing Fusion & Partner modes, a 5-Minute Warm-Up Arc, and shareable Prompt Cards.",
       url: "https://fleurdedance.github.io/the-elemental-deck/",
       status: "live",
-      accent: "#B85C38",
+      accent: "#D47A4E",
+      cardTone: "#171211",
+      cardArt: "assets/cards/elemental-deck.jpg",
+      cardArtPos: "76% 20%",
       badge: "Creative Flow",
       glyph: "elemental",
       routes: ["creative-flow", "body-prep", "partner-game-night"],
@@ -208,27 +217,32 @@ window.FDD_STUDIO_DATA = {
       hasAudio: true,
       hasProjector: true,
       highlights: [
-        "Collapsible Mode Objective Guide + visual Examples",
-        "Guided 5-Minute Elemental Warm-Up Arc",
-        "Single, Fusion & Opposing Partner Modes + Body Center cues",
-        "Organic Elemental Ambience, No Floor/Knees filter & Mirror Mode"
+        "Full-bleed painterly canvas & Unified Trio stage (≤ 3 focus elements)",
+        "Tactile elemental chimes, organic soundscapes & live Dynamic curves",
+        "Guided 5-Minute Warm-Up Arc + shareable Prompt Card PNG export",
+        "Opposing Fusion & Partner modes, Feel It cues, Deck Filter & Mirror Mode"
       ],
       routeTips: {
-        "body-prep": "Run the 5-Minute Elemental Warm-Up Arc (Earth → Water → Fire → Air → Aether) to arrive in your body.",
-        "creative-flow": "Try Fusion Mode (opposing Upper & Lower body elements) with Evolve on for smooth mid-phrase shifts.",
-        "partner-game-night": "Choose Partner Mode with Connection Lens on — opposing elements guaranteed every round."
+        "body-prep": "Choose Warm-Up Arc on the welcome screen to flow through Earth → Water → Fire → Air → Aether in 5 minutes.",
+        "creative-flow": "Start in Solo Flow with elemental ambience on, tap Feel It for physical cues, or turn on Evolve (Shift 1) in Studio Controls.",
+        "partner-game-night": "Choose Partner Play for a full-bleed opposing split canvas with a shared Connection medallion every round."
       }
     },
     {
       id: "movement-catalyst",
       name: "Movement Catalyst",
-      subtitle: "Laban & Somatic Improv Studio • 91 Prompts",
-      goal: "Step out of autopilot choreography using one calm Laban/somatic lens at a time (or layer all 5).",
-      shortSummary: "Break autopilot habits with 91 guided Laban & somatic prompts—start with 1 calm card, or layer all 5 reels.",
-      description: "Step out of trained muscle memory with 91 curated Laban Effort, Bartenieff, and somatic prompts. Opens in calm 1-Card Guided Focus with plain-English Laban basics, collapsible mode objectives, Habit-Breaker steering, 3-Part Phrase stories, and Secret Mismatch partner rounds.",
+      subtitle: "Kinetic Atelier • Laban & Somatic Studio • 91 Prompts",
+      goal: "Step out of autopilot choreography using one calm Laban Essential lens at a time (or layer all 5).",
+      shortSummary: "Kinetic Atelier studio with living Laban geometry, Essentials-first 1-Card Spotlight, Contrast Flip & 91 curated prompts.",
+      description: "Step out of trained muscle memory in a distraction-free Kinetic Atelier (≤ 3 focus elements) featuring living Laban spatial geometry, harmonic 5-lens audio, Essentials-first 1-Card Spotlight (expandable to All 5 Reels & Deep Lab), contextual Why It Works explanations, Habit-Breaker steering, 3-Part Phrase stories, Secret Mismatch partner play, Sparks Journal, and shareable Prompt Cards.",
       url: "https://fleurdedance.github.io/movement-catalyst/",
       status: "live",
-      accent: "#7E5ED1",
+      accent: "#B884E8",
+      cardTone: "#13121a",
+      cardArt: "assets/cards/movement-catalyst.png",
+      cardArtPos: "right 14px center",
+      cardArtSize: "196px 196px",
+      cardArtRepeat: "no-repeat",
       badge: "Laban Studio",
       glyph: "catalyst",
       routes: ["creative-flow", "partner-game-night"],
@@ -236,16 +250,16 @@ window.FDD_STUDIO_DATA = {
       players: ["solo", "partner", "group"],
       duration: "5–25 min",
       hasAudio: true,
-      hasProjector: false,
+      hasProjector: true,
       highlights: [
-        "Starts in calm 1-Card Focus (expand to All 5 Reels anytime)",
-        "Mode Objective Guides + plain-English Laban Basics",
-        "91 Laban, Bartenieff & somatic prompts + Habit-Breaker",
-        "Secret Mismatch hidden-cue partner game & 3-Part Phrases"
+        "Essentials-first 1-Card Spotlight + living Laban kinetic geometry",
+        "All 91 Laban, Bartenieff, BMC & somatic prompts + Why It Works peek",
+        "Habit-Breaker steering, Contrast Flip, 3-Part Phrases & Secret Mismatch",
+        "Harmonic 5-lens chimes, Sparks Journal, Floor View & PNG Card export"
       ],
       routeTips: {
-        "creative-flow": "Start with 1 Card (Guided) and live inside a single Laban quality for one full song, then press Contrast Flip.",
-        "partner-game-night": "Play Secret Mismatch — each partner dances a hidden quality for 30 seconds and guesses the other's cue."
+        "creative-flow": "Start in Solo Flow with Laban Essentials and live inside one prompt for a full track, then tap Flip for its polar opposite.",
+        "partner-game-night": "Choose Secret Mismatch — each partner dances a hidden Effort & Catalyst for 45 seconds and guesses the other's cue."
       }
     },
     {
@@ -258,6 +272,8 @@ window.FDD_STUDIO_DATA = {
       url: "https://fleurdedance.github.io/tensegrity-quest/",
       status: "live",
       accent: "#3D7E68",
+      cardTone: "#14211c",
+      cardArt: "assets/cards/tensegrity-quest.svg",
       badge: "Joint-Smart Prep",
       glyph: "tensegrity",
       routes: ["body-prep", "technique-musicality"],
