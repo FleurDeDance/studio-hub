@@ -1436,3 +1436,98 @@ body.projector-mode .btn-launch-primary {
     grid-template-columns: 1fr;
   }
 }
+
+/* ==========================================================================
+   V2.1.0 GOAL CLARITY & MOBILE-FIRST POLISH
+   ========================================================================== */
+body {
+  overflow-x: hidden;
+}
+
+.app-summary-goal strong {
+  color: var(--app-accent, var(--ink));
+}
+
+.details-goal-box {
+  background: color-mix(in srgb, var(--ink) 5%, transparent);
+  border: 1px solid var(--border, rgba(0, 0, 0, 0.1));
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+@media (max-width: 680px) {
+  .utility-strip {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .utility-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .utility-pill,
+  .utility-icon {
+    min-height: 38px;
+  }
+
+  .view-bar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .segmented-tabs {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .seg-tab {
+    justify-content: center;
+    min-height: 42px;
+  }
+
+  .app-card-actions {
+    gap: 8px;
+  }
+
+  .btn-launch-primary,
+  .btn-details-link {
+    min-height: 44px;
+  }
+
+  .stage-bar {
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    padding: 8px 10px;
+    gap: 8px;
+  }
+
+  .stage-bar-left {
+    min-width: 0;
+    flex: 1;
+  }
+
+  .stage-app-name {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 130px;
+  }
+
+  .stage-back-btn,
+  .stage-ext-btn,
+  .stage-icon-btn {
+    min-height: 38px;
+    white-space: nowrap;
+  }
+
+  .modal-card {
+    max-height: 92dvh;
+    overflow-y: auto;
+  }
+}
