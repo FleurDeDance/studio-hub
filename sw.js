@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fdd-studio-hub-v17';
+const CACHE_NAME = 'fdd-studio-hub-v18';
 const CORE_ASSETS = [
   './',
   './index.html',

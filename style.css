@@ -662,6 +662,61 @@ button {
   color: #f2cf7c;
 }
 
+.app-level-row {
+  display: flex;
+  align-items: center;
+  margin: -2px 0 10px;
+}
+
+.app-level-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(15, 17, 21, 0.42);
+  color: rgba(244, 240, 232, 0.9);
+}
+
+.app-level-pill.level-starter {
+  background: rgba(70, 168, 140, 0.22);
+  border-color: rgba(94, 212, 179, 0.42);
+  color: #9ff0d8;
+}
+
+.app-level-pill.level-all {
+  background: rgba(223, 178, 83, 0.18);
+  border-color: rgba(223, 178, 83, 0.42);
+  color: #f6dc9c;
+}
+
+.app-level-pill.level-wcs {
+  background: rgba(184, 132, 232, 0.18);
+  border-color: rgba(184, 132, 232, 0.42);
+  color: #e4c8ff;
+}
+
+.app-card:not(.has-art) .app-level-pill.level-starter {
+  background: rgba(61, 139, 116, 0.12);
+  border-color: rgba(61, 139, 116, 0.32);
+  color: #286a56;
+}
+
+.app-card:not(.has-art) .app-level-pill.level-all {
+  background: rgba(167, 123, 44, 0.12);
+  border-color: rgba(167, 123, 44, 0.34);
+  color: #7d5818;
+}
+
+.app-card:not(.has-art) .app-level-pill.level-wcs {
+  background: rgba(132, 100, 214, 0.12);
+  border-color: rgba(132, 100, 214, 0.34);
+  color: #5b3fa8;
+}
+
 .app-summary {
   margin: 0 0 14px;
   max-width: 88%;

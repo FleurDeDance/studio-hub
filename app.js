@@ -102,6 +102,7 @@
     tabApps: document.getElementById("tabApps"),
     tabSessions: document.getElementById("tabSessions"),
     tabAppsCount: document.getElementById("tabAppsCount"),
+    tabSessionsCount: document.getElementById("tabSessionsCount"),
     viewBarMeta: document.getElementById("viewBarMeta"),
     inlineSuggestion: document.getElementById("inlineSuggestion"),
     panelApps: document.getElementById("panelApps"),
@@ -389,6 +390,9 @@
     if (dom.tabAppsCount) {
       dom.tabAppsCount.textContent = String(apps.length);
     }
+    if (dom.tabSessionsCount) {
+      dom.tabSessionsCount.textContent = String(DATA.recipes.length);
+    }
 
     // Active tab states
     const isAppsTab = state.activeViewTab === "apps";
@@ -498,6 +502,12 @@
                   ${isStarred ? "★" : "☆"}
                 </button>
               </div>
+
+              ${
+                app.levelTag
+                  ? `<div class="app-level-row"><span class="app-level-pill level-${escapeHtml(app.levelTone || "all")}">${escapeHtml(app.levelTag)}</span></div>`
+                  : ""
+              }
 
               ${
                 routeTip
@@ -677,6 +687,7 @@
           ${app.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join("")}
         </ul>
         <div class="details-meta">
+          ${app.levelTag ? `<div><strong>Experience level:</strong> ${escapeHtml(app.levelTag)}</div>` : ""}
           <div><strong>Great for:</strong> ${escapeHtml(stylesText)}</div>
           <div><strong>Format:</strong> ${escapeHtml(extras.join(" · "))}</div>
         </div>
@@ -740,6 +751,11 @@
 
     if (dom.studioStage) dom.studioStage.hidden = false;
     document.body.classList.add("stage-open");
+    try {
+      window.scrollTo({ top: 0, behavior: "auto" });
+    } catch {
+      // Ignore
+    }
     postStageState(true);
 
     if (dom.stageLoading) {

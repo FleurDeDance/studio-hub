@@ -6,7 +6,7 @@
    ========================================================================== */
 
 window.FDD_STUDIO_DATA = {
-  hubVersion: "2.8.0",
+  hubVersion: "2.9.0",
   brand: {
     name: "Fleur de Dance",
     hubTitle: "Studio Hub",
@@ -23,7 +23,7 @@ window.FDD_STUDIO_DATA = {
       id: "body-prep",
       label: "Warm-Up & Body Prep",
       shortLabel: "Body Prep",
-      summary: "Joint-safe activation, 360° breath & grounding",
+      summary: "Joint-safe activation, deep 360° breath & grounding",
       accent: "#3D8B74",
       icon: "sunrise",
       recommendedCombo: {
@@ -42,7 +42,7 @@ window.FDD_STUDIO_DATA = {
       id: "creative-flow",
       label: "Creative Flow & Improv",
       shortLabel: "Creative Flow",
-      summary: "Elements, Laban cues & fresh expression",
+      summary: "Elements, playful movement cues & fresh expression",
       accent: "#8464D6",
       icon: "flow",
       recommendedCombo: {
@@ -61,7 +61,7 @@ window.FDD_STUDIO_DATA = {
       id: "technique-musicality",
       label: "Technique & Musicality",
       shortLabel: "Technique",
-      summary: "Boom/Tick ear training & 32-beat phrasing",
+      summary: "Beat ear training, grounded turns & 32-beat phrasing",
       accent: "#168F82",
       icon: "compass",
       recommendedCombo: {
@@ -82,7 +82,7 @@ window.FDD_STUDIO_DATA = {
       id: "partner-game-night",
       label: "Partner Play & Game Night",
       shortLabel: "Game Night",
-      summary: "WCS dice, twist cards & studio TV games",
+      summary: "Spin wheels, WCS dice, twist cards & studio TV games",
       accent: "#C95267",
       icon: "spark",
       recommendedCombo: {
@@ -120,6 +120,8 @@ window.FDD_STUDIO_DATA = {
       cardTone: "#1e161a",
       cardArt: "assets/cards/spin-and-sway.svg",
       badge: "Studio Wheel",
+      levelTag: "All Levels · Any Dance",
+      levelTone: "all",
       glyph: "wheel",
       routes: ["partner-game-night", "creative-flow"],
       styles: ["West Coast Swing", "Ballroom & Partner", "Any Dance"],
@@ -151,6 +153,8 @@ window.FDD_STUDIO_DATA = {
       cardTone: "#14141b",
       cardArt: "assets/cards/rhythm-roulette.svg",
       badge: "Triple Families",
+      levelTag: "WCS Foundations+ · Triples",
+      levelTone: "wcs",
       glyph: "rhythm",
       routes: ["technique-musicality", "creative-flow", "partner-game-night"],
       styles: ["West Coast Swing", "Ballroom & Partner", "Any Dance"],
@@ -183,6 +187,8 @@ window.FDD_STUDIO_DATA = {
       cardTone: "#0f1c22",
       cardArt: "assets/cards/downbeat-decoder.svg",
       badge: "Acoustic Atelier",
+      levelTag: "Great First Step · Any Dance",
+      levelTone: "starter",
       glyph: "downbeat",
       routes: ["technique-musicality", "body-prep", "partner-game-night"],
       styles: ["West Coast Swing", "Ballroom & Partner", "Any Dance"],
@@ -215,6 +221,8 @@ window.FDD_STUDIO_DATA = {
       cardTone: "#161520",
       cardArt: "assets/cards/phrase-architect.svg",
       badge: "Phrasing Atelier",
+      levelTag: "Foundations+ · Musicality",
+      levelTone: "wcs",
       glyph: "phrase",
       routes: ["technique-musicality", "creative-flow", "partner-game-night"],
       styles: ["West Coast Swing", "Ballroom & Partner", "Country / NC2S"],
@@ -247,6 +255,8 @@ window.FDD_STUDIO_DATA = {
       cardTone: "#16141a",
       cardArt: "assets/cards/slot-and-roll.svg",
       badge: "WCS Dice Atelier",
+      levelTag: "WCS Foundations+ · Partner",
+      levelTone: "wcs",
       glyph: "dice",
       routes: ["partner-game-night", "technique-musicality"],
       styles: ["West Coast Swing"],
@@ -279,6 +289,8 @@ window.FDD_STUDIO_DATA = {
       cardArt: "assets/cards/elemental-deck.jpg",
       cardArtPos: "76% 20%",
       badge: "Creative Flow",
+      levelTag: "Great First Step · Any Dance",
+      levelTone: "starter",
       glyph: "elemental",
       routes: ["creative-flow", "body-prep", "partner-game-night"],
       styles: ["Any Dance / Somatic", "West Coast Swing", "Ballroom & Partner"],
@@ -314,6 +326,8 @@ window.FDD_STUDIO_DATA = {
       cardArtSize: "196px 196px",
       cardArtRepeat: "no-repeat",
       badge: "Laban Studio",
+      levelTag: "All Levels · Laban & Improv",
+      levelTone: "all",
       glyph: "catalyst",
       routes: ["creative-flow", "partner-game-night"],
       styles: ["Any Dance / Somatic", "West Coast Swing", "Ballroom & Partner"],
@@ -345,6 +359,8 @@ window.FDD_STUDIO_DATA = {
       cardTone: "#0f1816",
       cardArt: "assets/cards/tensegrity-quest.svg",
       badge: "Joint-Smart Prep",
+      levelTag: "Great First Step · Any Dance",
+      levelTone: "starter",
       glyph: "tensegrity",
       routes: ["body-prep", "technique-musicality"],
       styles: ["Any Dance / Somatic", "Hypermobility-Friendly"],
@@ -376,6 +392,8 @@ window.FDD_STUDIO_DATA = {
       cardTone: "#0d1414",
       cardArt: "assets/cards/root-and-turn.svg",
       badge: "Alignment & Turns",
+      levelTag: "Great First Step · Any Dance",
+      levelTone: "starter",
       glyph: "tensegrity",
       routes: ["body-prep", "technique-musicality"],
       styles: ["Any Dance / Somatic", "West Coast Swing", "Ballroom & Partner"],
@@ -406,6 +424,8 @@ window.FDD_STUDIO_DATA = {
       status: "live",
       accent: "#168F82",
       badge: "WCS Anatomy Atlas",
+      levelTag: "WCS Reference · Anatomy",
+      levelTone: "wcs",
       glyph: "atlas-wcs",
       routes: ["technique-musicality", "body-prep"],
       styles: ["West Coast Swing"],
@@ -430,6 +450,31 @@ window.FDD_STUDIO_DATA = {
      GUIDED SESSIONS (Multi-app workflows in the second clean tab)
      ------------------------------------------------------------------------ */
   recipes: [
+    {
+      id: "brand-new-first-10",
+      title: "Brand-New Dancer First 10 Minutes",
+      duration: "10 min",
+      mood: "Great First Step · Zero Experience Needed",
+      routeId: "body-prep",
+      description: "Brand new to dancing? Start here to hear the beat, feel balanced on your feet, and move freely—no partner or terminology needed.",
+      steps: [
+        {
+          appId: "downbeat-decoder",
+          duration: "3 min",
+          prompt: "Choose Beginner in Stem Lab and slide Band Mix to 0% to hear the grounded Boom (1, 3, 5, 7) vs. crisp Tick (2, 4, 6, 8)."
+        },
+        {
+          appId: "root-and-turn",
+          duration: "3 min",
+          prompt: "Try Rung 1 (Foot Tripod) to build calm, stacked balance before ever attempting a turn."
+        },
+        {
+          appId: "the-elemental-deck",
+          duration: "4 min",
+          prompt: "Start the guided Warm-Up Arc and tap Feel It anytime for easy, everyday movement cues."
+        }
+      ]
+    },
     {
       id: "solo-reset",
       title: "15-Min Solo Studio Reset",
