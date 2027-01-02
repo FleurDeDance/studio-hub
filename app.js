@@ -53,6 +53,7 @@
   };
 
   const APP_GLYPHS = {
+    wheel: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M12 3v6.5"/><path d="M12 14.5V21"/><path d="M3 12h6.5"/><path d="M14.5 12H21"/><path d="M5.64 5.64l4.6 4.6"/><path d="M13.76 13.76l4.6 4.6"/></svg>`,
     rhythm: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5" stroke-dasharray="3.5 2.5"/><polygon points="12 5.5 14 12 12 18.5 10 12" fill="currentColor" stroke="none"/></svg>`,
     downbeat: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="14.5" r="4"/><circle cx="7.5" cy="14.5" r="1.4" fill="currentColor" stroke="none"/><path d="M15.5 6.5l1.3 2.5 2.7.5-2 1.9.4 2.7-2.4-1.2-2.4 1.2.4-2.7-2-1.9 2.7-.5 1.3-2.5z"/><path d="M3 20.5h18" opacity="0.6"/></svg>`,
     phrase: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="9" width="3.5" height="11" rx="1.2"/><rect x="8.5" y="13" width="3.5" height="7" rx="1.2"/><rect x="14" y="10.5" width="3.5" height="9.5" rx="1.2"/><rect x="19.5" y="5" width="2.5" height="15" rx="1"/><path d="M4.75 4l1.2 1.8-1.2 1.8-1.2-1.8L4.75 4z" fill="currentColor" stroke="none"/></svg>`,
