@@ -6,7 +6,7 @@
    ========================================================================== */
 
 window.FDD_STUDIO_DATA = {
-  hubVersion: "2.6.0",
+  hubVersion: "2.6.1",
   brand: {
     name: "Fleur de Dance",
     hubTitle: "Studio Hub",
