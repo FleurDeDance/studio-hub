@@ -246,24 +246,51 @@ button {
 }
 
 .hero-header {
+  position: relative;
   text-align: center;
-  max-width: 640px;
-  margin: 0 auto 28px;
+  width: 100%;
+  margin: 0 auto 22px;
+  padding: 32px 28px 30px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, #1b161b 0%, #14171f 54%, #1c1715 100%);
+  border: 1px solid rgba(223, 178, 83, 0.24);
+  box-shadow: 0 10px 28px rgba(24, 18, 20, 0.14);
+  overflow: hidden;
+}
+
+.hero-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(223, 178, 83, 0.17) 0%, transparent 66%),
+    radial-gradient(ellipse at 85% 100%, rgba(22, 143, 130, 0.11) 0%, transparent 58%);
+  pointer-events: none;
+}
+
+.hero-heading,
+.hero-subtitle {
+  position: relative;
+  z-index: 1;
 }
 
 .hero-heading {
   margin: 0 0 10px;
   font-family: var(--font-display);
-  font-size: clamp(1.9rem, 3.8vw, 2.65rem);
+  font-size: clamp(1.85rem, 3.8vw, 2.55rem);
   font-weight: 500;
   line-height: 1.15;
   letter-spacing: -0.01em;
+  color: #FAF6EE;
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.35);
 }
 
 .hero-subtitle {
-  margin: 0;
-  color: var(--text-muted);
-  font-size: 1rem;
+  margin: 0 auto;
+  max-width: 560px;
+  color: rgba(244, 240, 232, 0.80);
+  font-size: 0.98rem;
 }
 
 .route-grid {
@@ -1511,6 +1538,11 @@ body.projector-mode .btn-launch-primary {
 
   .utility-strip {
     margin-bottom: 20px;
+  }
+
+  .hero-header {
+    padding: 24px 18px 22px;
+    margin-bottom: 16px;
   }
 
   .brand-label {
