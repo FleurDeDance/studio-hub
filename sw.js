@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fdd-studio-hub-v11';
+const CACHE_NAME = 'fdd-studio-hub-v12';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -9,6 +9,7 @@ const CORE_ASSETS = [
   './assets/icon.svg',
   './assets/icon-192.png',
   './assets/icon-512.png',
+  './assets/cards/spin-and-sway.svg',
   './assets/cards/rhythm-roulette.svg',
   './assets/cards/downbeat-decoder.svg',
   './assets/cards/phrase-architect.svg',
