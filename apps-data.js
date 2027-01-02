@@ -6,7 +6,7 @@
    ========================================================================== */
 
 window.FDD_STUDIO_DATA = {
-  hubVersion: "2.6.1",
+  hubVersion: "2.6.2",
   brand: {
     name: "Fleur de Dance",
     hubTitle: "Studio Hub",
@@ -333,14 +333,14 @@ window.FDD_STUDIO_DATA = {
     {
       id: "tensegrity-quest",
       name: "Tensegrity Quest",
-      subtitle: "Hypermobility Micro-Workout & 360° Breath Deck",
-      goal: "Build hypermobility-safe joint stability in 3–15 min with zero gear, 1-tap Joint Guard & 360° breath.",
-      shortSummary: "Zero-gear joint-smart micro-workouts with 1-tap Joint Guard protection, plain-English Basics & a 360° breath pacer.",
-      description: "Hypermobility-friendly movement snacks that default to zero equipment (with Home Gym & Travel modes 1 tap away), featuring 1-tap Joint Guard filtering for tender joints, plain-English Basics, 1-tap swaps, and a calming slow-tempo & 360° breath audio pacer.",
+      subtitle: "Somatic Atelier • 66 Gold-Line Posture Diagrams & 360° Breath",
+      goal: "Build hypermobility-safe joint stability in 3–15 min with zero gear, 1-tap Joint Guard & Gold-Line posture demos.",
+      shortSummary: "Obsidian Dark somatic deck with animated Gold-Line posture diagrams for all 66 moves, 1-tap Joint Guard & 360° breath pacer.",
+      description: "A calm hypermobility-friendly somatic atelier (≤ 3 focus elements) featuring animated Gold-Line architectural posture diagrams across all 66 exercises, Zero-Gear default (+ Home Gym & Travel), 12 curated Quick Menus, 1-tap Joint Guard auto-protection, a wall-clock slow-tempo & 360° breath pacer with Smart Stops, Undo, and branded PNG Quest Cards.",
       url: "https://fleurdedance.github.io/tensegrity-quest/",
       status: "live",
-      accent: "#3D7E68",
-      cardTone: "#14211c",
+      accent: "#46A88C",
+      cardTone: "#0f1816",
       cardArt: "assets/cards/tensegrity-quest.svg",
       badge: "Joint-Smart Prep",
       glyph: "tensegrity",
@@ -351,10 +351,10 @@ window.FDD_STUDIO_DATA = {
       hasAudio: true,
       hasProjector: false,
       highlights: [
-        "1-tap Joint Guard filtering for tender or unstable joints",
-        "Zero-gear Studio/Living Room default (+ Home Gym & Travel)",
-        "Plain-English Basics + slow-tempo & 360° breath pacer",
-        "Smart Stops (full credit for stopping early) & Warm/Dark themes"
+        "Animated Gold-Line Somatic Posture Diagrams for all 66 moves + video slot",
+        "1-tap Joint Guard auto-swapping for tender shoulders, wrists, knees & back",
+        "Zero-gear Studio default (+ Home Gym, Travel & 12 curated Quick Menus)",
+        "Wall-clock 360° breath & slow-tempo pacer, Smart Stops & PNG Quest Cards"
       ],
       routeTips: {
         "body-prep": "Set your Joint Guard filter and pull 2–3 cards with the 360° breath pacer before stepping onto the floor.",
