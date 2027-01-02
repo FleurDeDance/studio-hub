@@ -6,7 +6,7 @@
    ========================================================================== */
 
 window.FDD_STUDIO_DATA = {
-  hubVersion: "2.6.2",
+  hubVersion: "2.6.3",
   brand: {
     name: "Fleur de Dance",
     hubTitle: "Studio Hub",
@@ -235,16 +235,16 @@ window.FDD_STUDIO_DATA = {
     {
       id: "slot-and-roll",
       name: "Slot & Roll",
-      subtitle: "West Coast Swing Modular Dice Game",
-      goal: "Turn WCS basics into seamless, musical 4-move loops you can dance to real 92 BPM music.",
-      shortSummary: "Roll 4 connected WCS moves in Simple or Studio view, draw 24 Twist Cards, lock 24/32 phrases & dance to 92 BPM.",
-      description: "A playful West Coast Swing pattern generator with a guided 1-move-at-a-time Simple View and full Studio View—complete with collapsible mode objectives, Foundations (1-Die) and Social Floor (2-Dice) tables, Three Triple Families, 24 Twist Cards, Phrase Lock extensions, and an embedded 92 BPM mix.",
+      subtitle: "Obsidian WCS Dice Atelier • 1-by-1 & 4-Slot Board",
+      goal: "Turn WCS basics into seamless, musical 4-move loops you can dance right away to the 92 BPM mix.",
+      shortSummary: "Obsidian & Gold WCS dice atelier with 1-by-1 Spotlight & 4-Slot Board, Three Triple Families, 24 Twists, 24/32 Lock & 92 BPM mix.",
+      description: "A calm West Coast Swing modular dice atelier (≤ 3 focus elements) with a seamless 1-by-1 Spotlight and 4-Slot Board—complete with Foundations (1-Die) & Social Floor (2-Dice bell curve) tables, tactile wooden dice & lock chimes, Three Triple Families, 24 Twist Cards, 24/32 Phrase Lock + Finish 32 tips, auto-loading FDD 92 BPM YouTube Mix, wall-clock Round Timer, Undo, Projector Mode, and PNG Combo Cards.",
       url: "https://fleurdedance.github.io/slot-and-roll/",
       status: "live",
-      accent: "#C26D1F",
-      cardTone: "#26191c",
+      accent: "#E2C078",
+      cardTone: "#16141a",
       cardArt: "assets/cards/slot-and-roll.svg",
-      badge: "WCS Dice Game",
+      badge: "WCS Dice Atelier",
       glyph: "dice",
       routes: ["partner-game-night", "technique-musicality"],
       styles: ["West Coast Swing"],
@@ -253,10 +253,10 @@ window.FDD_STUDIO_DATA = {
       hasAudio: true,
       hasProjector: true,
       highlights: [
-        "Guided Simple View (1 move at a time) & full Studio View",
-        "Foundations (1-Die) & Social Floor (2-Dice) + Mode Guide",
-        "Three Triple Families + 24 Twist Cards + 24/32 Phrase Lock",
-        "Studio Projector View + embedded FDD 92 BPM Mix"
+        "Unified 1-by-1 Spotlight & 4-Slot Board + Foundations (1-Die) & Social Floor (2-Dice)",
+        "Three Triple Families + 24 Twist Cards + 24/32 Phrase Lock & Finish 32 tips",
+        "Auto-loading FDD 92 BPM Mix, wall-clock Round Timer & tactile dice chimes",
+        "10-ft Studio Projector Mode, Undo (Z) & branded PNG Combo Cards"
       ],
       routeTips: {
         "partner-game-night": "Switch to Social Floor Mode + Projector View, roll a sequence, and deal a Twist Card for the room.",
