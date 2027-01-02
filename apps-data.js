@@ -6,7 +6,7 @@
    ========================================================================== */
 
 window.FDD_STUDIO_DATA = {
-  hubVersion: "2.4.0",
+  hubVersion: "2.5.0",
   brand: {
     name: "Fleur de Dance",
     hubTitle: "Studio Hub",
@@ -51,6 +51,7 @@ window.FDD_STUDIO_DATA = {
       appOrder: [
         "the-elemental-deck",
         "movement-catalyst",
+        "rhythm-roulette",
         "the-phrase-architect"
       ]
     },
@@ -67,6 +68,7 @@ window.FDD_STUDIO_DATA = {
       },
       appOrder: [
         "downbeat-decoder",
+        "rhythm-roulette",
         "the-phrase-architect",
         "slot-and-roll",
         "tensegrity-quest",
@@ -86,6 +88,7 @@ window.FDD_STUDIO_DATA = {
       },
       appOrder: [
         "slot-and-roll",
+        "rhythm-roulette",
         "the-phrase-architect",
         "downbeat-decoder",
         "movement-catalyst",
@@ -100,6 +103,38 @@ window.FDD_STUDIO_DATA = {
      `description` + `highlights` (revealed cleanly in Details).
      ------------------------------------------------------------------------ */
   apps: [
+    {
+      id: "rhythm-roulette",
+      name: "Rhythm Roulette",
+      subtitle: "Three Triple Families • Counts, Slows & Quicks Lab",
+      goal: "Master all 18 Swinging, Springing & Driving triple actions across proportional Slow (1 beat) and Quick (½ beat) rhythms.",
+      shortSummary: "Spin all 18 Swinging, Springing & Driving triple actions with proportional Slow (1 beat) & Quick (½ beat) counts and live L/R foot pads.",
+      description: "A focused Triple Families musicality atelier pairing all 18 Swinging, Springing, and Driving actions with proportional Slow (1 beat) and Quick (½ beat) rhythm variations, live Left/Right weight-transfer foot pads, 4 interactive half-beat tiles, 7 warm studio grooves (Straight & Swung), spoken Count or Slow/Quick callouts, Call & Response, and PNG Rhythm Card export.",
+      url: "https://fleurdedance.github.io/rhythm-roulette/",
+      status: "live",
+      accent: "#E2C078",
+      cardTone: "#14141b",
+      cardArt: "assets/cards/rhythm-roulette.svg",
+      badge: "Triple Families",
+      glyph: "rhythm",
+      routes: ["technique-musicality", "creative-flow", "partner-game-night"],
+      styles: ["West Coast Swing", "Ballroom & Partner", "Any Dance"],
+      players: ["solo", "partner", "group"],
+      duration: "5–25 min",
+      hasAudio: true,
+      hasProjector: true,
+      highlights: [
+        "All 18 Swinging, Springing & Driving triple actions + Lock Family",
+        "Proportional Slow (1 beat) & Quick (½ beat) blocks + live counts (1&2, 3&4, 5&6)",
+        "Live L/R weight-transfer foot pads + 4 interactive half-beat tiles",
+        "7 warm studio grooves (Straight & Swung), Voice Callouts & PNG Cards"
+      ],
+      routeTips: {
+        "technique-musicality": "Start on Foundations (Counts 3 & 4), lock one Triple Family, and drill its 6 actions across Classic, Reversed, and Delayed rhythms.",
+        "creative-flow": "Switch to All Variations, tap the 4 half-beat tiles to customize syncopations, or layer the optional Elemental Deck Crossover.",
+        "partner-game-night": "Turn on Call & Response and spoken Slow/Quick callouts to trade syncopated triples with a partner."
+      }
+    },
     {
       id: "downbeat-decoder",
       name: "Downbeat Decoder",
