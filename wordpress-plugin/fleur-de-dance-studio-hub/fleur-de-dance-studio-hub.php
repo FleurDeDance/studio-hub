@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Fleur de Dance — Studio Hub (Movement Ecosystem Launcher)
  * Description: Interactive launcher PWA for the Fleur de Dance movement ecosystem with a "How do you want to move today?" router (Warm-Up & Body Prep, Creative Flow & Improv, Technique & Musicality, Partner Play & Game Night), multi-app Studio Session Recipes, and built-in Studio Stage with mandatory audio/timer exit cutoff. Use shortcode [studio_hub] on any page or post.
- * Version: 2.6.3
+ * Version: 2.7.0
  * Author: Fleur de Dance
  * License: GPL-2.0-or-later
  */
@@ -11,7 +11,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'FDD_STUDIO_HUB_VERSION', '2.6.3' );
+define( 'FDD_STUDIO_HUB_VERSION', '2.7.0' );
 
 /**
  * Render the [studio_hub] shortcode.

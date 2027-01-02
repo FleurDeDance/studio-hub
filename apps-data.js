@@ -6,7 +6,7 @@
    ========================================================================== */
 
 window.FDD_STUDIO_DATA = {
-  hubVersion: "2.6.3",
+  hubVersion: "2.7.0",
   brand: {
     name: "Fleur de Dance",
     hubTitle: "Studio Hub",
@@ -31,6 +31,7 @@ window.FDD_STUDIO_DATA = {
         appIds: ["tensegrity-quest", "the-elemental-deck"]
       },
       appOrder: [
+        "root-and-turn",
         "tensegrity-quest",
         "the-elemental-deck",
         "downbeat-decoder",
@@ -70,6 +71,7 @@ window.FDD_STUDIO_DATA = {
       appOrder: [
         "downbeat-decoder",
         "rhythm-roulette",
+        "root-and-turn",
         "the-phrase-architect",
         "slot-and-roll",
         "tensegrity-quest",
@@ -359,6 +361,37 @@ window.FDD_STUDIO_DATA = {
       routeTips: {
         "body-prep": "Set your Joint Guard filter and pull 2–3 cards with the 360° breath pacer before stepping onto the floor.",
         "technique-musicality": "Use the slow-tempo pacer to train end-range joint control and balanced weight transfer."
+      }
+    },
+    {
+      id: "root-and-turn",
+      name: "Root & Turn",
+      subtitle: "5-Rung Grounded Alignment & Turn Atelier • 18 Drills",
+      goal: "Root before you turn — build grounded feet, stacked ribs-over-pelvis alignment, and effortless Right ↔ Left balance.",
+      shortSummary: "Obsidian Dark alignment & turn lab with 18 animated Gold-Line posture diagrams, Turn Compass, 5-Min Warm-Up & Why Did I Wobble fixer.",
+      description: "A universal 5-rung grounding, alignment, and progressive turn atelier (0° Root & Stack → 90° Prep & Collect → 180° Half Turn → 360° Single → 540°+ & 720° Doubles) featuring animated Gold-Line geometric posture diagrams for all 18 drills, an interactive Turn Compass & Plumb-Line Hold Ring, warm Rhodes/marimba chimes with optional voice, 5-Minute Grounded Warm-Up, Right vs. Left Symmetry tracking, 8-symptom Why Did I Wobble fixer, Mirror View, and PNG Symmetry Cards.",
+      url: "https://fleurdedance.github.io/root-and-turn/",
+      status: "live",
+      accent: "#46A88C",
+      cardTone: "#0d1414",
+      cardArt: "assets/cards/root-and-turn.svg",
+      badge: "Alignment & Turns",
+      glyph: "tensegrity",
+      routes: ["body-prep", "technique-musicality"],
+      styles: ["Any Dance / Somatic", "West Coast Swing", "Ballroom & Partner"],
+      players: ["solo"],
+      duration: "5–20 min",
+      hasAudio: true,
+      hasProjector: true,
+      highlights: [
+        "18 animated Gold-Line geometric posture diagrams across 5 progressive Rungs (0° → 720°)",
+        "Interactive Gold-Line Turn Compass & Plumb-Line Hold Ring with Rhodes/marimba chimes",
+        "Built-in 5-Minute Grounded Turn Warm-Up & 8-symptom Why Did I Wobble? fixer",
+        "Right vs. Left Symmetry Log, 10-ft Mirror View & branded PNG Symmetry Cards"
+      ],
+      routeTips: {
+        "body-prep": "Tap Start 5-Min Grounded Warm-Up on the welcome screen to root your foot tripod, stack your plumb line, and warm up both sides evenly.",
+        "technique-musicality": "Switch between Posture Diagram and Turn Compass on Rungs 3–5, and tap Why Did I Wobble? anytime a turn feels off-axis."
       }
     },
     {

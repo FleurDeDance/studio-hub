@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fdd-studio-hub-v15';
+const CACHE_NAME = 'fdd-studio-hub-v16';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -16,7 +16,8 @@ const CORE_ASSETS = [
   './assets/cards/slot-and-roll.svg',
   './assets/cards/elemental-deck.jpg',
   './assets/cards/movement-catalyst.png',
-  './assets/cards/tensegrity-quest.svg'
+  './assets/cards/tensegrity-quest.svg',
+  './assets/cards/root-and-turn.svg'
 ];
 
 self.addEventListener('install', (event) => {
