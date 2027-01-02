@@ -6,7 +6,7 @@
    ========================================================================== */
 
 window.FDD_STUDIO_DATA = {
-  hubVersion: "2.5.0",
+  hubVersion: "2.6.0",
   brand: {
     name: "Fleur de Dance",
     hubTitle: "Studio Hub",
@@ -50,6 +50,7 @@ window.FDD_STUDIO_DATA = {
       },
       appOrder: [
         "the-elemental-deck",
+        "spin-and-sway",
         "movement-catalyst",
         "rhythm-roulette",
         "the-phrase-architect"
@@ -87,6 +88,7 @@ window.FDD_STUDIO_DATA = {
         appIds: ["downbeat-decoder", "movement-catalyst", "slot-and-roll"]
       },
       appOrder: [
+        "spin-and-sway",
         "slot-and-roll",
         "rhythm-roulette",
         "the-phrase-architect",
@@ -103,6 +105,37 @@ window.FDD_STUDIO_DATA = {
      `description` + `highlights` (revealed cleanly in Details).
      ------------------------------------------------------------------------ */
   apps: [
+    {
+      id: "spin-and-sway",
+      name: "Spin & Sway",
+      subtitle: "16-Category Interactive Dance Wheel • Solo & Partner",
+      goal: "Spark instant creativity across Hand Holds, Connection Tone, Follower Invite, Emotions, Borrowed Flavors & Floor Physics.",
+      shortSummary: "Spin 16 organized dance categories (Single Wheel or 2–3 wheel Combo Spin) with Solo/Partner filters, explanations & Round Timer.",
+      description: "An animated 16-category Spin-the-Wheel dance game and studio workshop tool covering Partnering & Connection (Hand Holds, Connection Tone, Follower Invite, Body-Frame Catch), Expression & Storytelling (Emotions, Movie Genres, Animals), Body & Mechanics (Body Lead, Borrowed Flavors, Arm Styling, Turns), Space & Musicality, Party Wildcards, and an editable Custom Studio Wheel — complete with realistic peg ticks, Combo Spin, No-Repeat Elimination, Round Timer, and 10-ft Projector Mode.",
+      url: "https://fleurdedance.github.io/spin-and-sway/",
+      status: "live",
+      accent: "#E2B046",
+      cardTone: "#1e161a",
+      cardArt: "assets/cards/spin-and-sway.svg",
+      badge: "Studio Wheel",
+      glyph: "wheel",
+      routes: ["partner-game-night", "creative-flow"],
+      styles: ["West Coast Swing", "Ballroom & Partner", "Any Dance"],
+      players: ["solo", "partner", "group"],
+      duration: "5–30 min",
+      hasAudio: true,
+      hasProjector: true,
+      highlights: [
+        "16 organized categories (125 prompts) + editable Custom Studio Wheel",
+        "All / Solo / Partner smart filters with plain-English explanations & cues",
+        "Single Wheel + 2–3 category Combo Spin with slot locks & Elimination mode",
+        "Warm peg clicks, Rhodes landing chime, Round Timer & 10-ft Projector Mode"
+      ],
+      routeTips: {
+        "partner-game-night": "Open Combo Spin to layer Hand Holds + Emotions + Floor Texture, or turn on No-Repeat Elimination for group classes!",
+        "creative-flow": "Tap the Solo filter at the top and spin Body Lead, Movie Genres, or Borrowed Flavors for a playful 10-minute mirror lab."
+      }
+    },
     {
       id: "rhythm-roulette",
       name: "Rhythm Roulette",
