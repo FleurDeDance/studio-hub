@@ -6,7 +6,7 @@
    ========================================================================== */
 
 window.FDD_STUDIO_DATA = {
-  hubVersion: "2.7.0",
+  hubVersion: "2.8.0",
   brand: {
     name: "Fleur de Dance",
     hubTitle: "Studio Hub",
@@ -173,16 +173,16 @@ window.FDD_STUDIO_DATA = {
     {
       id: "downbeat-decoder",
       name: "Downbeat Decoder",
-      subtitle: "Boom & Tick Pocket Lab • Multi-Stem Ear Training",
+      subtitle: "Obsidian Acoustic Atelier • 5-Stem Boom & Tick Lab",
       goal: "Hear Boom (1, 3, 5, 7) vs. Tick (2, 4, 6, 8) automatically—even in busy songs—and never step flipped.",
-      shortSummary: "Hear Boom (1, 3, 5, 7) vs. Tick (2, 4, 6, 8) with live multi-stem grooves, tap games, and flip quizzes.",
-      description: "Train your ears to separate the Boom (downbeat: 1, 3, 5, 7) from the Tick (backbeat: 2, 4, 6, 8) using a live 5-stem synthesizer, Catch the Pocket timing game, Flip Detector quizzes, and Beginner-to-Experienced trap grooves.",
+      shortSummary: "Obsidian & Gold 5-stem acoustic atelier with Stem Lab, Catch the Pocket adaptive ladder, Flip Detector & PNG score cards.",
+      description: "An Obsidian & Champagne-Gold acoustic atelier (≤ 3 focus elements) that trains your ear to lock onto the grounded Boom (1, 3, 5, 7) vs. crisp Tick (2, 4, 6, 8) across 8 real-time 5-stem grooves (Beginner → Experienced Traps), featuring Stem Lab with Hold Solo (S) & Auto-Cycle, Catch the Pocket adaptive 5-level band ladder, Flip Detector (Cold Drop-In & Locked or Flipped?), 10-ft Projector Mode, and 1080×1350 PNG Pocket Score Cards.",
       url: "https://fleurdedance.github.io/downbeat-decoder/",
       status: "live",
-      accent: "#168F82",
+      accent: "#46A88C",
       cardTone: "#0f1c22",
       cardArt: "assets/cards/downbeat-decoder.svg",
-      badge: "Ear Training",
+      badge: "Acoustic Atelier",
       glyph: "downbeat",
       routes: ["technique-musicality", "body-prep", "partner-game-night"],
       styles: ["West Coast Swing", "Ballroom & Partner", "Any Dance"],
@@ -191,10 +191,10 @@ window.FDD_STUDIO_DATA = {
       hasAudio: true,
       hasProjector: true,
       highlights: [
-        "5-stem Strip & Reveal + Hold-to-Isolate (S)",
-        "Catch the Pocket adaptive timing game",
-        "Flip Detector (Cold Drop-In & Locked or Flipped?)",
-        "Beginner → Experienced Trap grooves + 10-ft Projector"
+        "Calm Obsidian & Gold 5-stem Stem Lab with Band Mix, Hold Solo (S) & Auto-Cycle",
+        "Catch the Pocket adaptive 5-level band ladder & Rushing/Laid-Back timing gauge",
+        "Flip Detector (Cold Drop-In & Locked or Flipped?) with Bare Boom-Tick proof",
+        "8 Beginner-to-Trap grooves, 10-ft Projector Mode & PNG Pocket Score Cards"
       ],
       routeTips: {
         "technique-musicality": "Start in Stem Lab with Hold-to-Isolate (S), then test your timing in Catch the Pocket.",
@@ -205,16 +205,16 @@ window.FDD_STUDIO_DATA = {
     {
       id: "the-phrase-architect",
       name: "The Phrase Architect",
-      subtitle: "Musicality Lab • 32-Beat Phrasing & Pattern Math",
-      goal: "Feel 32-beat (4×8) musical stories, catch surprise hits, and land cleanly on the golden Major 1.",
-      shortSummary: "Feel 4×8 musical architecture, hunt surprise hits, and map 6- and 8-count patterns cleanly onto Major 1.",
-      description: "An interactive musicality studio featuring 4×8 Phrase Pulse grids, Hit Hunter live improvisation teleprompter, Bridge to 1 pattern-to-phrase math, and Track Lab for marking hits on your own music.",
+      subtitle: "Obsidian Phrasing Atelier • 32-Beat Architecture & Bridge to 1",
+      goal: "Feel 32-beat (4×8) musical stories, catch surprise hits, and land every partner pattern cleanly on Major 1.",
+      shortSummary: "Obsidian & Gold 32-beat phrasing atelier with Phrase Pulse, Hit Hunter, Bridge to 1 pattern math, Track Lab & PNG Blueprint Cards.",
+      description: "An Obsidian & Champagne-Gold musicality atelier (≤ 3 focus elements) featuring a 4-Eight harmonic studio synth across 5 partner dance lenses, 4×8 Phrase Pulse pinning, Hit Hunter live teleprompter with Elemental Crossover, Bridge to 1 pattern-to-phrase math, Track Lab MP3/Room Sync hit marking, Runway & 10-ft Projector views, Saved Blueprints, and 1080×1350 PNG Phrase Cards.",
       url: "https://fleurdedance.github.io/the-phrase-architect/",
       status: "live",
-      accent: "#B88416",
+      accent: "#E2C078",
       cardTone: "#161520",
       cardArt: "assets/cards/phrase-architect.svg",
-      badge: "Musicality Lab",
+      badge: "Phrasing Atelier",
       glyph: "phrase",
       routes: ["technique-musicality", "creative-flow", "partner-game-night"],
       styles: ["West Coast Swing", "Ballroom & Partner", "Country / NC2S"],
@@ -223,10 +223,10 @@ window.FDD_STUDIO_DATA = {
       hasAudio: true,
       hasProjector: true,
       highlights: [
-        "4×8 Phrase Pulse & custom beat pinning",
-        "Hit Hunter teleprompter + Elemental crossover",
-        "Bridge to 1 (6 & 8-count pattern math)",
-        "Track Lab MP3 loader & Room Music Sync"
+        "4×8 Phrase Pulse grid & Runway view with 5 partner style lenses & 6 studio presets",
+        "Hit Hunter live teleprompter with Guided/Studio/Improviser & Elemental Crossover",
+        "Bridge to 1 visual pattern-to-phrase math (6/8-ct patterns + +2/+4 extensions)",
+        "Track Lab MP3 & Room Music Sync, Saved Blueprints & PNG Phrase Cards"
       ],
       routeTips: {
         "technique-musicality": "Open Bridge to 1 to see how 6- and 8-count patterns cross barlines and land cleanly on Major 1.",
